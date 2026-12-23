@@ -1,5 +1,5 @@
 {
-  "updated_at": "23 Dec 2026, 09:17 PM IST",
+  "updated_at": "23 Dec 2026, 10:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "116,870",
-    "gold22k": "107,134",
-    "goldChgStr": "-₹488 (-0.42%)",
-    "goldPctStr": "-0.42%",
+    "gold24k": "116,948",
+    "gold22k": "107,206",
+    "goldChgStr": "-₹410 (-0.35%)",
+    "goldPctStr": "-0.35%",
     "goldPos": false,
-    "silver1kg": "133,728",
-    "silverChgStr": "+₹416 (+0.31%)",
-    "silverPctStr": "+0.31%",
+    "silver1kg": "134,216",
+    "silverChgStr": "+₹904 (+0.68%)",
+    "silverPctStr": "+0.68%",
     "silverPos": true
   },
   "gainers": [
@@ -885,12 +885,17 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
+      "time": "Wed, 23 Dec 2026 21:52:09 +0530"
+    },
+    {
       "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
       "time": "Wed, 23 Dec 2026 20:52:34 +0530"
     },
     {
-      "title": "US stocks open subdued after inflation data; AI worries linger",
+      "title": "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
       "time": "Wed, 23 Dec 2026 20:07:42 +0530"
     },
@@ -908,11 +913,6 @@
       "title": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
       "time": "Wed, 23 Dec 2026 17:59:14 +0530"
-    },
-    {
-      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
-      "time": "Wed, 23 Dec 2026 17:58:09 +0530"
     }
   ]
 }
