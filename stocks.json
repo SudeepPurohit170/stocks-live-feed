@@ -1,5 +1,5 @@
 {
-  "updated_at": "23 Dec 2026, 08:55 PM IST",
+  "updated_at": "23 Dec 2026, 09:05 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "116,811",
-    "gold22k": "107,081",
-    "goldChgStr": "-₹547 (-0.47%)",
-    "goldPctStr": "-0.47%",
+    "gold24k": "116,814",
+    "gold22k": "107,084",
+    "goldChgStr": "-₹543 (-0.46%)",
+    "goldPctStr": "-0.46%",
     "goldPos": false,
-    "silver1kg": "133,663",
-    "silverChgStr": "+₹351 (+0.26%)",
-    "silverPctStr": "+0.26%",
+    "silver1kg": "133,712",
+    "silverChgStr": "+₹400 (+0.30%)",
+    "silverPctStr": "+0.30%",
     "silverPos": true
   },
   "gainers": [
@@ -895,7 +895,7 @@
       "time": "Wed, 23 Dec 2026 19:00:46 +0530"
     },
     {
-      "title": "US Market Live Updates: US stocks open muted as inflation data reinforces rate hike bets, AI worries persist",
+      "title": "US Market Live Updates: US stocks steady after inflation data reinforces Fed rate hike outlook",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
       "time": "Wed, 23 Dec 2026 18:51:49 +0530"
     },
