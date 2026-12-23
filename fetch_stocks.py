@@ -54,6 +54,11 @@ RSS_FEEDS = [
     "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
 ]
 
+# Indicative India landed multipliers (excl. 3% GST & making charges)
+# Adjust slightly if you want closer alignment to IBJA (ibjarates.com) or retail jewellers
+GOLD_INDIA_MULTIPLIER = 1.155
+SILVER_INDIA_MULTIPLIER = 1.20
+
 def get_indices():
     results = []
     for name, meta in INDICES.items():
@@ -83,14 +88,14 @@ def get_bullion():
         gold_hist = yf.Ticker("GC=F").history(period="5d")["Close"]
         silver_hist = yf.Ticker("SI=F").history(period="5d")["Close"]
 
-        # 1 troy ounce = 31.1035 grams; Indian retail includes approx. import duty/GST
-        gold_24k_10g = (float(gold_hist.iloc[-1]) / 31.1035) * 10 * float(usd_inr) * 1.09
-        gold_prev = (float(gold_hist.iloc[-2]) / 31.1035) * 10 * float(usd_inr) * 1.09
+        # 1 troy ounce = 31.1035 grams; adjusted with India import duty & landed estimate
+        gold_24k_10g = (float(gold_hist.iloc[-1]) / 31.1035) * 10 * float(usd_inr) * GOLD_INDIA_MULTIPLIER
+        gold_prev = (float(gold_hist.iloc[-2]) / 31.1035) * 10 * float(usd_inr) * GOLD_INDIA_MULTIPLIER
         gold_chg = gold_24k_10g - gold_prev
         gold_pct = (gold_chg / gold_prev) * 100
 
-        silver_1kg = (float(silver_hist.iloc[-1]) / 31.1035) * 1000 * float(usd_inr) * 1.09
-        silver_prev = (float(silver_hist.iloc[-2]) / 31.1035) * 1000 * float(usd_inr) * 1.09
+        silver_1kg = (float(silver_hist.iloc[-1]) / 31.1035) * 1000 * float(usd_inr) * SILVER_INDIA_MULTIPLIER
+        silver_prev = (float(silver_hist.iloc[-2]) / 31.1035) * 1000 * float(usd_inr) * SILVER_INDIA_MULTIPLIER
         silver_chg = silver_1kg - silver_prev
         silver_pct = (silver_chg / silver_prev) * 100
 
@@ -104,6 +109,7 @@ def get_bullion():
             "silverChgStr": f"{'+' if silver_chg >= 0 else '-'}₹{abs(round(silver_chg))} ({silver_pct:+.2f}%)",
             "silverPctStr": f"{silver_pct:+.2f}%",
             "silverPos": silver_chg >= 0,
+            "note": "Indicative India landed rate (excl. 3% GST & making charges)",
         }
     except Exception as e:
         print(f"Bullion error: {e}")
