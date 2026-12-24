@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 06:00 PM IST",
+  "updated_at": "24 Dec 2026, 07:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,179.20",
-      "diff": "▼ -786.12 (-0.95%)",
-      "pct": "-0.95%",
+      "val": "82,141.19",
+      "diff": "▼ -824.14 (-0.99%)",
+      "pct": "-0.99%",
       "pos": false
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "126,092",
-    "gold22k": "115,588",
-    "goldChgStr": "+₹1232 (+0.99%)",
-    "goldPctStr": "+0.99%",
+    "gold24k": "125,945",
+    "gold22k": "115,454",
+    "goldChgStr": "+₹1210 (+0.97%)",
+    "goldPctStr": "+0.97%",
     "goldPos": true,
-    "silver1kg": "152,593",
-    "silverChgStr": "+₹3958 (+2.66%)",
-    "silverPctStr": "+2.66%",
+    "silver1kg": "152,798",
+    "silverChgStr": "+₹4312 (+2.90%)",
+    "silverPctStr": "+2.90%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -816,34 +816,34 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/gqgs-big-india-u-turn-from-rs-37000-crore-bet-to-heavy-selling/videoshow/137016560.cms",
+      "time": "Thu, 24 Dec 2026 18:24:00 +0530"
+    },
+    {
+      "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
+      "time": "Thu, 24 Dec 2026 18:13:01 +0530"
+    },
+    {
+      "title": "India bonds post first weekly loss in three on oil spike",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+      "time": "Thu, 24 Dec 2026 17:55:00 +0530"
+    },
+    {
+      "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
+      "time": "Thu, 24 Dec 2026 17:52:10 +0530"
+    },
+    {
+      "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
+      "time": "Thu, 24 Dec 2026 17:38:54 +0530"
+    },
+    {
       "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
       "time": "Thu, 24 Dec 2026 16:52:19 +0530"
-    },
-    {
-      "title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
-      "time": "Thu, 24 Dec 2026 16:21:46 +0530"
-    },
-    {
-      "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
-      "time": "Thu, 24 Dec 2026 12:34:03 +0530"
-    },
-    {
-      "title": "Japan bond yields steady as government plans unchanged debt issuance",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
-      "time": "Thu, 24 Dec 2026 11:07:38 +0530"
-    },
-    {
-      "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
-      "time": "Thu, 24 Dec 2026 10:56:30 +0530"
-    },
-    {
-      "title": "India bonds hemmed in by debt supply, oil-led caution",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
-      "time": "Thu, 24 Dec 2026 10:48:37 +0530"
     }
   ]
 }
