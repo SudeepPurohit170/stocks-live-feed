@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 05:00 PM IST",
+  "updated_at": "24 Dec 2026, 06:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,141.19",
-      "diff": "▼ -824.14 (-0.99%)",
-      "pct": "-0.99%",
+      "val": "82,179.20",
+      "diff": "▼ -786.12 (-0.95%)",
+      "pct": "-0.95%",
       "pos": false
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "126,319",
-    "gold22k": "115,797",
-    "goldChgStr": "+₹1460 (+1.17%)",
-    "goldPctStr": "+1.17%",
+    "gold24k": "126,092",
+    "gold22k": "115,588",
+    "goldChgStr": "+₹1232 (+0.99%)",
+    "goldPctStr": "+0.99%",
     "goldPos": true,
-    "silver1kg": "152,844",
-    "silverChgStr": "+₹4209 (+2.83%)",
-    "silverPctStr": "+2.83%",
+    "silver1kg": "152,593",
+    "silverChgStr": "+₹3958 (+2.66%)",
+    "silverPctStr": "+2.66%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -816,6 +816,11 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
+      "time": "Thu, 24 Dec 2026 16:52:19 +0530"
+    },
+    {
       "title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
       "time": "Thu, 24 Dec 2026 16:21:46 +0530"
@@ -839,11 +844,6 @@
       "title": "India bonds hemmed in by debt supply, oil-led caution",
       "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
       "time": "Thu, 24 Dec 2026 10:48:37 +0530"
-    },
-    {
-      "title": "Why is REalloys stock surging? China rare-earth curbs trigger rally",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-is-realloys-stock-surging-china-rare-earth-curbs-trigger-rally/slideshow/137005391.cms",
-      "time": "Thu, 24 Dec 2026 10:42:25 +0530"
     }
   ]
 }
