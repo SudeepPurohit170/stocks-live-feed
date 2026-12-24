@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 08:00 PM IST",
+  "updated_at": "24 Dec 2026, 09:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "124,735",
-    "gold22k": "114,344",
-    "goldChgStr": "+₹390 (+0.31%)",
-    "goldPctStr": "+0.31%",
+    "gold24k": "126,186",
+    "gold22k": "115,675",
+    "goldChgStr": "+₹1451 (+1.16%)",
+    "goldPctStr": "+1.16%",
     "goldPos": true,
-    "silver1kg": "148,486",
-    "silverChgStr": "+₹1733 (+1.18%)",
-    "silverPctStr": "+1.18%",
+    "silver1kg": "153,604",
+    "silverChgStr": "+₹5118 (+3.45%)",
+    "silverPctStr": "+3.45%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -816,7 +816,17 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
-      "title": "US Stock Market live: US stock futures rise as US-China trade truce lifts sentiment; Nvidia, Micron in focus",
+      "title": "SEBI proposes wider automatic trading curbs to prevent insider trading",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+      "time": "Thu, 24 Dec 2026 20:38:14 +0530"
+    },
+    {
+      "title": "US stocks open higher as US-China trade truce brings Christmas cheer",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
+      "time": "Thu, 24 Dec 2026 20:20:57 +0530"
+    },
+    {
+      "title": "US Stock Market live: Wall Street trades higher as US-China trade truce extension lifts sentiment",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
       "time": "Thu, 24 Dec 2026 19:10:23 +0530"
     },
@@ -834,16 +844,6 @@
       "title": "India bonds post first weekly loss in three on oil spike",
       "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
       "time": "Thu, 24 Dec 2026 17:55:00 +0530"
-    },
-    {
-      "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
-      "time": "Thu, 24 Dec 2026 17:52:10 +0530"
-    },
-    {
-      "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
-      "time": "Thu, 24 Dec 2026 17:38:54 +0530"
     }
   ]
 }
