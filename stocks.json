@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 09:00 PM IST",
+  "updated_at": "24 Dec 2026, 10:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "126,186",
-    "gold22k": "115,675",
-    "goldChgStr": "+₹1451 (+1.16%)",
-    "goldPctStr": "+1.16%",
+    "gold24k": "125,828",
+    "gold22k": "115,346",
+    "goldChgStr": "+₹1093 (+0.88%)",
+    "goldPctStr": "+0.88%",
     "goldPos": true,
-    "silver1kg": "153,604",
-    "silverChgStr": "+₹5118 (+3.45%)",
-    "silverPctStr": "+3.45%",
+    "silver1kg": "153,461",
+    "silverChgStr": "+₹4974 (+3.35%)",
+    "silverPctStr": "+3.35%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -816,17 +816,17 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
-      "title": "SEBI proposes wider automatic trading curbs to prevent insider trading",
+      "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
       "time": "Thu, 24 Dec 2026 20:38:14 +0530"
     },
     {
-      "title": "US stocks open higher as US-China trade truce brings Christmas cheer",
+      "title": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
       "time": "Thu, 24 Dec 2026 20:20:57 +0530"
     },
     {
-      "title": "US Stock Market live: Wall Street trades higher as US-China trade truce extension lifts sentiment",
+      "title": "US Stock Market live: US stocks rise on trade optimism, megacap gains ahead of Christmas",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
       "time": "Thu, 24 Dec 2026 19:10:23 +0530"
     },
