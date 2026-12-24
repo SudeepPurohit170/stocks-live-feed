@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 04:01 PM IST",
+  "updated_at": "24 Dec 2026, 05:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,179.20",
-      "diff": "▼ -786.12 (-0.95%)",
-      "pct": "-0.95%",
+      "val": "82,141.19",
+      "diff": "▼ -824.14 (-0.99%)",
+      "pct": "-0.99%",
       "pos": false
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "126,488",
-    "gold22k": "115,952",
-    "goldChgStr": "+₹1629 (+1.30%)",
-    "goldPctStr": "+1.30%",
+    "gold24k": "126,319",
+    "gold22k": "115,797",
+    "goldChgStr": "+₹1460 (+1.17%)",
+    "goldPctStr": "+1.17%",
     "goldPos": true,
-    "silver1kg": "153,238",
-    "silverChgStr": "+₹4603 (+3.10%)",
-    "silverPctStr": "+3.10%",
+    "silver1kg": "152,844",
+    "silverChgStr": "+₹4209 (+2.83%)",
+    "silverPctStr": "+2.83%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -816,6 +816,11 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
+      "time": "Thu, 24 Dec 2026 16:21:46 +0530"
+    },
+    {
       "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
       "link": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
       "time": "Thu, 24 Dec 2026 12:34:03 +0530"
@@ -839,11 +844,6 @@
       "title": "Why is REalloys stock surging? China rare-earth curbs trigger rally",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-is-realloys-stock-surging-china-rare-earth-curbs-trigger-rally/slideshow/137005391.cms",
       "time": "Thu, 24 Dec 2026 10:42:25 +0530"
-    },
-    {
-      "title": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nissan-shares-surge-15-on-toyota-tie-up-talks-5-things-to-know/slideshow/137003572.cms",
-      "time": "Thu, 24 Dec 2026 10:31:03 +0530"
     }
   ]
 }
