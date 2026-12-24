@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 10:00 PM IST",
+  "updated_at": "24 Dec 2026, 11:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,828",
-    "gold22k": "115,346",
-    "goldChgStr": "+₹1093 (+0.88%)",
-    "goldPctStr": "+0.88%",
+    "gold24k": "125,800",
+    "gold22k": "115,321",
+    "goldChgStr": "+₹1065 (+0.85%)",
+    "goldPctStr": "+0.85%",
     "goldPos": true,
-    "silver1kg": "153,461",
-    "silverChgStr": "+₹4974 (+3.35%)",
-    "silverPctStr": "+3.35%",
+    "silver1kg": "153,210",
+    "silverChgStr": "+₹4724 (+3.18%)",
+    "silverPctStr": "+3.18%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
