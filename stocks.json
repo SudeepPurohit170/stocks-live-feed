@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 07:00 PM IST",
+  "updated_at": "24 Dec 2026, 08:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,945",
-    "gold22k": "115,454",
-    "goldChgStr": "+₹1210 (+0.97%)",
-    "goldPctStr": "+0.97%",
+    "gold24k": "124,735",
+    "gold22k": "114,344",
+    "goldChgStr": "+₹390 (+0.31%)",
+    "goldPctStr": "+0.31%",
     "goldPos": true,
-    "silver1kg": "152,798",
-    "silverChgStr": "+₹4312 (+2.90%)",
-    "silverPctStr": "+2.90%",
+    "silver1kg": "148,486",
+    "silverChgStr": "+₹1733 (+1.18%)",
+    "silverPctStr": "+1.18%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -816,6 +816,11 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "US Stock Market live: US stock futures rise as US-China trade truce lifts sentiment; Nvidia, Micron in focus",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
+      "time": "Thu, 24 Dec 2026 19:10:23 +0530"
+    },
+    {
       "title": "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
       "link": "https://economictimes.indiatimes.com/markets/stocks/gqgs-big-india-u-turn-from-rs-37000-crore-bet-to-heavy-selling/videoshow/137016560.cms",
       "time": "Thu, 24 Dec 2026 18:24:00 +0530"
@@ -839,11 +844,6 @@
       "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
       "time": "Thu, 24 Dec 2026 17:38:54 +0530"
-    },
-    {
-      "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
-      "time": "Thu, 24 Dec 2026 16:52:19 +0530"
     }
   ]
 }
