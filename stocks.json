@@ -1,48 +1,48 @@
 {
-  "updated_at": "23 Dec 2026, 11:36 PM IST",
+  "updated_at": "24 Dec 2026, 09:00 AM IST",
   "indices": [
     {
       "exchange": "NSE",
       "name": "NIFTY 50",
       "val": "25,526.00",
-      "diff": "▼ -36.55 (-0.14%)",
-      "pct": "-0.14%",
-      "pos": false
+      "diff": "▲ +60.80 (+0.24%)",
+      "pct": "+0.24%",
+      "pos": true
     },
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,815.05",
-      "diff": "▼ -462.77 (-0.56%)",
-      "pct": "-0.56%",
-      "pos": false
+      "val": "82,965.33",
+      "diff": "▲ +133.77 (+0.16%)",
+      "pct": "+0.16%",
+      "pos": true
     },
     {
       "exchange": "NSE",
       "name": "NIFTY BANK",
       "val": "62,990.50",
-      "diff": "▲ +83.55 (+0.13%)",
-      "pct": "+0.13%",
+      "diff": "▲ +251.50 (+0.40%)",
+      "pct": "+0.40%",
       "pos": true
     },
     {
       "exchange": "NSE",
       "name": "NIFTY IT",
       "val": "32,353.10",
-      "diff": "▼ -388.70 (-1.19%)",
-      "pct": "-1.19%",
+      "diff": "▼ -419.00 (-1.28%)",
+      "pct": "-1.28%",
       "pos": false
     }
   ],
   "bullion": {
-    "gold24k": "124,918",
-    "gold22k": "114,512",
-    "goldChgStr": "+₹562 (+0.45%)",
-    "goldPctStr": "+0.45%",
+    "gold24k": "125,522",
+    "gold22k": "115,066",
+    "goldChgStr": "+₹1206 (+0.97%)",
+    "goldPctStr": "+0.97%",
     "goldPos": true,
-    "silver1kg": "150,071",
-    "silverChgStr": "+₹3306 (+2.25%)",
-    "silverPctStr": "+2.25%",
+    "silver1kg": "151,652",
+    "silverChgStr": "+₹4934 (+3.36%)",
+    "silverPctStr": "+3.36%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -56,8 +56,8 @@
       "chg": "+19.30",
       "pct": "+1.81%",
       "raw_pct": 1.81,
-      "vol": "4.14M",
-      "raw_vol": 4135299,
+      "vol": "3.89M",
+      "raw_vol": 3888180,
       "pos": true,
       "signal": "Neutral"
     },
@@ -70,8 +70,8 @@
       "chg": "+36.50",
       "pct": "+1.70%",
       "raw_pct": 1.7,
-      "vol": "902K",
-      "raw_vol": 901772,
+      "vol": "819K",
+      "raw_vol": 818818,
       "pos": true,
       "signal": "Neutral"
     },
@@ -85,7 +85,7 @@
       "pct": "+1.21%",
       "raw_pct": 1.21,
       "vol": "1.36M",
-      "raw_vol": 1355582,
+      "raw_vol": 1355622,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -99,7 +99,7 @@
       "pct": "+0.94%",
       "raw_pct": 0.94,
       "vol": "1.10M",
-      "raw_vol": 1099464,
+      "raw_vol": 1099530,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -112,8 +112,8 @@
       "chg": "+26.40",
       "pct": "+0.76%",
       "raw_pct": 0.76,
-      "vol": "1.27M",
-      "raw_vol": 1266242,
+      "vol": "1.19M",
+      "raw_vol": 1187320,
       "pos": true,
       "signal": "Neutral"
     },
@@ -126,8 +126,8 @@
       "chg": "+12.10",
       "pct": "+0.75%",
       "raw_pct": 0.75,
-      "vol": "8.71M",
-      "raw_vol": 8708437,
+      "vol": "8.46M",
+      "raw_vol": 8457398,
       "pos": true,
       "signal": "Neutral"
     },
@@ -140,8 +140,8 @@
       "chg": "+86.00",
       "pct": "+0.73%",
       "raw_pct": 0.73,
-      "vol": "196K",
-      "raw_vol": 196010,
+      "vol": "187K",
+      "raw_vol": 186876,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -154,8 +154,8 @@
       "chg": "+2.00",
       "pct": "+0.66%",
       "raw_pct": 0.66,
-      "vol": "11.28M",
-      "raw_vol": 11280322,
+      "vol": "10.93M",
+      "raw_vol": 10934500,
       "pos": true,
       "signal": "Neutral"
     },
@@ -168,8 +168,8 @@
       "chg": "+26.40",
       "pct": "+0.62%",
       "raw_pct": 0.62,
-      "vol": "1.17M",
-      "raw_vol": 1165677,
+      "vol": "1.13M",
+      "raw_vol": 1134239,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -182,8 +182,8 @@
       "chg": "+5.60",
       "pct": "+0.52%",
       "raw_pct": 0.52,
-      "vol": "5.21M",
-      "raw_vol": 5214313,
+      "vol": "4.97M",
+      "raw_vol": 4974957,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -196,8 +196,8 @@
       "chg": "+8.90",
       "pct": "+0.49%",
       "raw_pct": 0.49,
-      "vol": "493K",
-      "raw_vol": 493186,
+      "vol": "477K",
+      "raw_vol": 477029,
       "pos": true,
       "signal": "Neutral"
     },
@@ -210,8 +210,8 @@
       "chg": "+1.50",
       "pct": "+0.47%",
       "raw_pct": 0.47,
-      "vol": "7.51M",
-      "raw_vol": 7510551,
+      "vol": "7.05M",
+      "raw_vol": 7054238,
       "pos": true,
       "signal": "Neutral"
     },
@@ -225,7 +225,7 @@
       "pct": "+0.44%",
       "raw_pct": 0.44,
       "vol": "5.18M",
-      "raw_vol": 5184655,
+      "raw_vol": 5184802,
       "pos": true,
       "signal": "Neutral"
     },
@@ -238,8 +238,8 @@
       "chg": "+2.50",
       "pct": "+0.25%",
       "raw_pct": 0.25,
-      "vol": "1.28M",
-      "raw_vol": 1282784,
+      "vol": "1.25M",
+      "raw_vol": 1252485,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -252,8 +252,8 @@
       "chg": "+4.00",
       "pct": "+0.19%",
       "raw_pct": 0.19,
-      "vol": "1.78M",
-      "raw_vol": 1775361,
+      "vol": "1.71M",
+      "raw_vol": 1710209,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -266,8 +266,8 @@
       "chg": "+0.30",
       "pct": "+0.03%",
       "raw_pct": 0.03,
-      "vol": "20.39M",
-      "raw_vol": 20393963,
+      "vol": "19.74M",
+      "raw_vol": 19735004,
       "pos": true,
       "signal": "Neutral"
     },
@@ -280,8 +280,8 @@
       "chg": "+0.00",
       "pct": "+0.00%",
       "raw_pct": 0.0,
-      "vol": "7.08M",
-      "raw_vol": 7075131,
+      "vol": "6.46M",
+      "raw_vol": 6463204,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -294,8 +294,8 @@
       "chg": "+0.00",
       "pct": "+0.00%",
       "raw_pct": 0.0,
-      "vol": "5.40M",
-      "raw_vol": 5402516,
+      "vol": "5.04M",
+      "raw_vol": 5043776,
       "pos": true,
       "signal": "Weak / Watch"
     }
@@ -310,8 +310,8 @@
       "chg": "-26.65",
       "pct": "-2.80%",
       "raw_pct": -2.8,
-      "vol": "3.94M",
-      "raw_vol": 3936040,
+      "vol": "3.75M",
+      "raw_vol": 3750468,
       "pos": false,
       "signal": "Neutral"
     },
@@ -324,8 +324,8 @@
       "chg": "-5.95",
       "pct": "-1.53%",
       "raw_pct": -1.53,
-      "vol": "9.20M",
-      "raw_vol": 9196391,
+      "vol": "8.98M",
+      "raw_vol": 8979537,
       "pos": false,
       "signal": "Neutral"
     },
@@ -338,8 +338,8 @@
       "chg": "-33.00",
       "pct": "-1.30%",
       "raw_pct": -1.3,
-      "vol": "2.38M",
-      "raw_vol": 2380001,
+      "vol": "2.25M",
+      "raw_vol": 2248501,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -352,8 +352,8 @@
       "chg": "-175.00",
       "pct": "-1.28%",
       "raw_pct": -1.28,
-      "vol": "524K",
-      "raw_vol": 523808,
+      "vol": "507K",
+      "raw_vol": 506527,
       "pos": false,
       "signal": "Neutral"
     },
@@ -366,8 +366,8 @@
       "chg": "-18.10",
       "pct": "-1.25%",
       "raw_pct": -1.25,
-      "vol": "1.28M",
-      "raw_vol": 1277770,
+      "vol": "1.15M",
+      "raw_vol": 1152980,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -380,8 +380,8 @@
       "chg": "-2.29",
       "pct": "-1.21%",
       "raw_pct": -1.21,
-      "vol": "4.45M",
-      "raw_vol": 4450978,
+      "vol": "4.15M",
+      "raw_vol": 4149462,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -394,8 +394,8 @@
       "chg": "-12.10",
       "pct": "-1.08%",
       "raw_pct": -1.08,
-      "vol": "4.99M",
-      "raw_vol": 4987394,
+      "vol": "4.66M",
+      "raw_vol": 4656985,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -408,8 +408,8 @@
       "chg": "-3.65",
       "pct": "-0.71%",
       "raw_pct": -0.71,
-      "vol": "18.59M",
-      "raw_vol": 18588867,
+      "vol": "18.13M",
+      "raw_vol": 18125635,
       "pos": false,
       "signal": "Neutral"
     },
@@ -422,8 +422,8 @@
       "chg": "-8.30",
       "pct": "-0.37%",
       "raw_pct": -0.37,
-      "vol": "1.52M",
-      "raw_vol": 1519076,
+      "vol": "1.50M",
+      "raw_vol": 1501718,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -436,8 +436,8 @@
       "chg": "-0.28",
       "pct": "-0.18%",
       "raw_pct": -0.18,
-      "vol": "10.37M",
-      "raw_vol": 10373607,
+      "vol": "9.73M",
+      "raw_vol": 9729006,
       "pos": false,
       "signal": "Neutral"
     },
@@ -450,8 +450,8 @@
       "chg": "-0.25",
       "pct": "-0.09%",
       "raw_pct": -0.09,
-      "vol": "6.95M",
-      "raw_vol": 6953761,
+      "vol": "6.57M",
+      "raw_vol": 6568326,
       "pos": false,
       "signal": "Neutral"
     }
@@ -466,8 +466,8 @@
       "chg": "+19.30",
       "pct": "+1.81%",
       "raw_pct": 1.81,
-      "vol": "4.14M",
-      "raw_vol": 4135299,
+      "vol": "3.89M",
+      "raw_vol": 3888180,
       "pos": true,
       "signal": "Neutral"
     },
@@ -480,8 +480,8 @@
       "chg": "+36.50",
       "pct": "+1.70%",
       "raw_pct": 1.7,
-      "vol": "902K",
-      "raw_vol": 901772,
+      "vol": "819K",
+      "raw_vol": 818818,
       "pos": true,
       "signal": "Neutral"
     },
@@ -495,7 +495,7 @@
       "pct": "+1.21%",
       "raw_pct": 1.21,
       "vol": "1.36M",
-      "raw_vol": 1355582,
+      "raw_vol": 1355622,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -509,7 +509,7 @@
       "pct": "+0.94%",
       "raw_pct": 0.94,
       "vol": "1.10M",
-      "raw_vol": 1099464,
+      "raw_vol": 1099530,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -522,8 +522,8 @@
       "chg": "+26.40",
       "pct": "+0.76%",
       "raw_pct": 0.76,
-      "vol": "1.27M",
-      "raw_vol": 1266242,
+      "vol": "1.19M",
+      "raw_vol": 1187320,
       "pos": true,
       "signal": "Neutral"
     },
@@ -536,8 +536,8 @@
       "chg": "+12.10",
       "pct": "+0.75%",
       "raw_pct": 0.75,
-      "vol": "8.71M",
-      "raw_vol": 8708437,
+      "vol": "8.46M",
+      "raw_vol": 8457398,
       "pos": true,
       "signal": "Neutral"
     },
@@ -550,8 +550,8 @@
       "chg": "+86.00",
       "pct": "+0.73%",
       "raw_pct": 0.73,
-      "vol": "196K",
-      "raw_vol": 196010,
+      "vol": "187K",
+      "raw_vol": 186876,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -564,8 +564,8 @@
       "chg": "+2.00",
       "pct": "+0.66%",
       "raw_pct": 0.66,
-      "vol": "11.28M",
-      "raw_vol": 11280322,
+      "vol": "10.93M",
+      "raw_vol": 10934500,
       "pos": true,
       "signal": "Neutral"
     },
@@ -578,8 +578,8 @@
       "chg": "+26.40",
       "pct": "+0.62%",
       "raw_pct": 0.62,
-      "vol": "1.17M",
-      "raw_vol": 1165677,
+      "vol": "1.13M",
+      "raw_vol": 1134239,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -592,8 +592,8 @@
       "chg": "+5.60",
       "pct": "+0.52%",
       "raw_pct": 0.52,
-      "vol": "5.21M",
-      "raw_vol": 5214313,
+      "vol": "4.97M",
+      "raw_vol": 4974957,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -606,8 +606,8 @@
       "chg": "+8.90",
       "pct": "+0.49%",
       "raw_pct": 0.49,
-      "vol": "493K",
-      "raw_vol": 493186,
+      "vol": "477K",
+      "raw_vol": 477029,
       "pos": true,
       "signal": "Neutral"
     },
@@ -620,8 +620,8 @@
       "chg": "+1.50",
       "pct": "+0.47%",
       "raw_pct": 0.47,
-      "vol": "7.51M",
-      "raw_vol": 7510551,
+      "vol": "7.05M",
+      "raw_vol": 7054238,
       "pos": true,
       "signal": "Neutral"
     },
@@ -635,7 +635,7 @@
       "pct": "+0.44%",
       "raw_pct": 0.44,
       "vol": "5.18M",
-      "raw_vol": 5184655,
+      "raw_vol": 5184802,
       "pos": true,
       "signal": "Neutral"
     },
@@ -648,8 +648,8 @@
       "chg": "+2.50",
       "pct": "+0.25%",
       "raw_pct": 0.25,
-      "vol": "1.28M",
-      "raw_vol": 1282784,
+      "vol": "1.25M",
+      "raw_vol": 1252485,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -662,8 +662,8 @@
       "chg": "+4.00",
       "pct": "+0.19%",
       "raw_pct": 0.19,
-      "vol": "1.78M",
-      "raw_vol": 1775361,
+      "vol": "1.71M",
+      "raw_vol": 1710209,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -676,8 +676,8 @@
       "chg": "+0.30",
       "pct": "+0.03%",
       "raw_pct": 0.03,
-      "vol": "20.39M",
-      "raw_vol": 20393963,
+      "vol": "19.74M",
+      "raw_vol": 19735004,
       "pos": true,
       "signal": "Neutral"
     },
@@ -690,8 +690,8 @@
       "chg": "+0.00",
       "pct": "+0.00%",
       "raw_pct": 0.0,
-      "vol": "7.08M",
-      "raw_vol": 7075131,
+      "vol": "6.46M",
+      "raw_vol": 6463204,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -704,8 +704,8 @@
       "chg": "+0.00",
       "pct": "+0.00%",
       "raw_pct": 0.0,
-      "vol": "5.40M",
-      "raw_vol": 5402516,
+      "vol": "5.04M",
+      "raw_vol": 5043776,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -718,8 +718,8 @@
       "chg": "-0.25",
       "pct": "-0.09%",
       "raw_pct": -0.09,
-      "vol": "6.95M",
-      "raw_vol": 6953761,
+      "vol": "6.57M",
+      "raw_vol": 6568326,
       "pos": false,
       "signal": "Neutral"
     },
@@ -732,8 +732,8 @@
       "chg": "-0.28",
       "pct": "-0.18%",
       "raw_pct": -0.18,
-      "vol": "10.37M",
-      "raw_vol": 10373607,
+      "vol": "9.73M",
+      "raw_vol": 9729006,
       "pos": false,
       "signal": "Neutral"
     },
@@ -746,8 +746,8 @@
       "chg": "-8.30",
       "pct": "-0.37%",
       "raw_pct": -0.37,
-      "vol": "1.52M",
-      "raw_vol": 1519076,
+      "vol": "1.50M",
+      "raw_vol": 1501718,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -760,8 +760,8 @@
       "chg": "-3.65",
       "pct": "-0.71%",
       "raw_pct": -0.71,
-      "vol": "18.59M",
-      "raw_vol": 18588867,
+      "vol": "18.13M",
+      "raw_vol": 18125635,
       "pos": false,
       "signal": "Neutral"
     },
@@ -774,8 +774,8 @@
       "chg": "-12.10",
       "pct": "-1.08%",
       "raw_pct": -1.08,
-      "vol": "4.99M",
-      "raw_vol": 4987394,
+      "vol": "4.66M",
+      "raw_vol": 4656985,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -788,8 +788,8 @@
       "chg": "-2.29",
       "pct": "-1.21%",
       "raw_pct": -1.21,
-      "vol": "4.45M",
-      "raw_vol": 4450978,
+      "vol": "4.15M",
+      "raw_vol": 4149462,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -802,8 +802,8 @@
       "chg": "-18.10",
       "pct": "-1.25%",
       "raw_pct": -1.25,
-      "vol": "1.28M",
-      "raw_vol": 1277770,
+      "vol": "1.15M",
+      "raw_vol": 1152980,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -816,8 +816,8 @@
       "chg": "-175.00",
       "pct": "-1.28%",
       "raw_pct": -1.28,
-      "vol": "524K",
-      "raw_vol": 523808,
+      "vol": "507K",
+      "raw_vol": 506527,
       "pos": false,
       "signal": "Neutral"
     },
@@ -830,8 +830,8 @@
       "chg": "-33.00",
       "pct": "-1.30%",
       "raw_pct": -1.3,
-      "vol": "2.38M",
-      "raw_vol": 2380001,
+      "vol": "2.25M",
+      "raw_vol": 2248501,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -844,8 +844,8 @@
       "chg": "-5.95",
       "pct": "-1.53%",
       "raw_pct": -1.53,
-      "vol": "9.20M",
-      "raw_vol": 9196391,
+      "vol": "8.98M",
+      "raw_vol": 8979537,
       "pos": false,
       "signal": "Neutral"
     },
@@ -858,8 +858,8 @@
       "chg": "-26.65",
       "pct": "-2.80%",
       "raw_pct": -2.8,
-      "vol": "3.94M",
-      "raw_vol": 3936040,
+      "vol": "3.75M",
+      "raw_vol": 3750468,
       "pos": false,
       "signal": "Neutral"
     }
@@ -886,34 +886,34 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
-      "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
-      "time": "Wed, 23 Dec 2026 21:52:09 +0530"
+      "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137001494.cms",
+      "time": "Thu, 24 Dec 2026 08:36:03 +0530"
     },
     {
-      "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
-      "time": "Wed, 23 Dec 2026 20:52:34 +0530"
+      "title": "Nilesh Shah flags need for a wider investment playbook for 2027",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/change-your-game-as-pitch-is-changing/articleshow/137001110.cms",
+      "time": "Thu, 24 Dec 2026 08:16:19 +0530"
     },
     {
-      "title": "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
-      "time": "Wed, 23 Dec 2026 20:07:42 +0530"
+      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms",
+      "time": "Thu, 24 Dec 2026 07:41:31 +0530"
     },
     {
-      "title": "India bonds climb as oil slide sparks bargain buying",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
-      "time": "Wed, 23 Dec 2026 19:00:46 +0530"
+      "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
+      "time": "Thu, 24 Dec 2026 07:39:37 +0530"
     },
     {
-      "title": "US Market Live Updates: US stocks steady after inflation data reinforces Fed rate hike outlook",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
-      "time": "Wed, 23 Dec 2026 18:51:49 +0530"
+      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade higher",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
+      "time": "Thu, 24 Dec 2026 06:57:02 +0530"
     },
     {
-      "title": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
-      "time": "Wed, 23 Dec 2026 17:59:14 +0530"
+      "title": "Battered Bitcoin braces for $9 billion Christmas expiry",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
+      "time": "Thu, 24 Dec 2026 06:49:37 +0530"
     }
   ]
 }
