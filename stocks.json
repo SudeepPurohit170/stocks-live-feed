@@ -1,5 +1,5 @@
 {
-  "updated_at": "25 Dec 2026, 10:25 AM IST",
+  "updated_at": "25 Dec 2026, 10:30 AM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -40,9 +40,9 @@
     "goldChgStr": "+₹970 (+0.78%)",
     "goldPctStr": "+0.78%",
     "goldPos": true,
-    "silver1kg": "153,283",
-    "silverChgStr": "+₹4632 (+3.12%)",
-    "silverPctStr": "+3.12%",
+    "silver1kg": "152,104",
+    "silverChgStr": "+₹3453 (+2.32%)",
+    "silverPctStr": "+2.32%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
