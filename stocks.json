@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 03:50 PM IST",
+  "updated_at": "28 Dec 2026, 03:55 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,754.25",
-      "diff": "▲ +575.05 (+0.70%)",
-      "pct": "+0.70%",
+      "val": "82,519.08",
+      "diff": "▲ +339.88 (+0.41%)",
+      "pct": "+0.41%",
       "pos": true
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,452",
-    "gold22k": "115,002",
-    "goldChgStr": "-₹1156 (-0.91%)",
-    "goldPctStr": "-0.91%",
+    "gold24k": "125,466",
+    "gold22k": "115,014",
+    "goldChgStr": "-₹1142 (-0.90%)",
+    "goldPctStr": "-0.90%",
     "goldPos": false,
-    "silver1kg": "151,228",
-    "silverChgStr": "-₹1800 (-1.18%)",
-    "silverPctStr": "-1.18%",
+    "silver1kg": "151,319",
+    "silverChgStr": "-₹1710 (-1.12%)",
+    "silverPctStr": "-1.12%",
     "silverPos": false,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -126,8 +126,8 @@
       "chg": "+16.00",
       "pct": "+0.98%",
       "raw_pct": 0.98,
-      "vol": "5.61M",
-      "raw_vol": 5611886,
+      "vol": "5.45M",
+      "raw_vol": 5451760,
       "pos": true,
       "signal": "Neutral"
     },
@@ -182,8 +182,8 @@
       "chg": "+18.50",
       "pct": "+0.87%",
       "raw_pct": 0.87,
-      "vol": "1.66M",
-      "raw_vol": 1664717,
+      "vol": "1.60M",
+      "raw_vol": 1601560,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -280,8 +280,8 @@
       "chg": "+7.90",
       "pct": "+0.32%",
       "raw_pct": 0.32,
-      "vol": "287K",
-      "raw_vol": 286813,
+      "vol": "270K",
+      "raw_vol": 269527,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -294,8 +294,8 @@
       "chg": "+10.00",
       "pct": "+0.29%",
       "raw_pct": 0.29,
-      "vol": "1.22M",
-      "raw_vol": 1221734,
+      "vol": "1.16M",
+      "raw_vol": 1161589,
       "pos": true,
       "signal": "Neutral"
     },
@@ -466,8 +466,8 @@
       "chg": "+16.00",
       "pct": "+0.98%",
       "raw_pct": 0.98,
-      "vol": "5.61M",
-      "raw_vol": 5611886,
+      "vol": "5.45M",
+      "raw_vol": 5451760,
       "pos": true,
       "signal": "Neutral"
     },
@@ -522,8 +522,8 @@
       "chg": "+18.50",
       "pct": "+0.87%",
       "raw_pct": 0.87,
-      "vol": "1.66M",
-      "raw_vol": 1664717,
+      "vol": "1.60M",
+      "raw_vol": 1601560,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -620,8 +620,8 @@
       "chg": "+7.90",
       "pct": "+0.32%",
       "raw_pct": 0.32,
-      "vol": "287K",
-      "raw_vol": 286813,
+      "vol": "270K",
+      "raw_vol": 269527,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -634,8 +634,8 @@
       "chg": "+10.00",
       "pct": "+0.29%",
       "raw_pct": 0.29,
-      "vol": "1.22M",
-      "raw_vol": 1221734,
+      "vol": "1.16M",
+      "raw_vol": 1161589,
       "pos": true,
       "signal": "Neutral"
     },
