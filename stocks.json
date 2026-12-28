@@ -1,5 +1,5 @@
 {
-  "updated_at": "25 Dec 2026, 11:00 PM IST",
+  "updated_at": "28 Dec 2026, 09:00 AM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,15 +35,15 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,843",
-    "gold22k": "115,360",
-    "goldChgStr": "+₹970 (+0.78%)",
-    "goldPctStr": "+0.78%",
-    "goldPos": true,
-    "silver1kg": "152,104",
-    "silverChgStr": "+₹3453 (+2.32%)",
-    "silverPctStr": "+2.32%",
-    "silverPos": true,
+    "gold24k": "124,333",
+    "gold22k": "113,976",
+    "goldChgStr": "-₹1456 (-1.16%)",
+    "goldPctStr": "-1.16%",
+    "goldPos": false,
+    "silver1kg": "150,339",
+    "silverChgStr": "-₹1699 (-1.12%)",
+    "silverPctStr": "-1.12%",
+    "silverPos": false,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
   "gainers": [
@@ -816,34 +816,34 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
-      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
-      "time": "Fri, 25 Dec 2026 14:13:18 +0530"
+      "title": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
+      "time": "Mon, 28 Dec 2026 08:35:47 +0530"
     },
     {
-      "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
-      "time": "Fri, 25 Dec 2026 14:08:23 +0530"
+      "title": "D-Street's decade-long winning run at risk as AI hedge fades",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms",
+      "time": "Mon, 28 Dec 2026 08:05:01 +0530"
     },
     {
-      "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
-      "time": "Fri, 25 Dec 2026 11:22:47 +0530"
+      "title": "Euro set for worst year since 2015; yen on intervention watch",
+      "link": "https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms",
+      "time": "Mon, 28 Dec 2026 07:46:15 +0530"
     },
     {
-      "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
-      "time": "Fri, 25 Dec 2026 10:00:21 +0530"
+      "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus",
+      "link": "https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms",
+      "time": "Mon, 28 Dec 2026 07:42:39 +0530"
     },
     {
-      "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
-      "time": "Fri, 25 Dec 2026 09:43:29 +0530"
+      "title": "Gold slips as Fed rate-hike bets dampen appeal",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms",
+      "time": "Mon, 28 Dec 2026 07:41:51 +0530"
     },
     {
-      "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
-      "link": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
-      "time": "Fri, 25 Dec 2026 09:41:15 +0530"
+      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: Gift Nifty drops marginally; Asian stocks slip",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+      "time": "Mon, 28 Dec 2026 07:18:19 +0530"
     }
   ]
 }
