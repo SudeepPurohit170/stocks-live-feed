@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 05:00 PM IST",
+  "updated_at": "28 Dec 2026, 06:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,479.22",
-      "diff": "▲ +300.02 (+0.37%)",
-      "pct": "+0.37%",
+      "val": "82,519.08",
+      "diff": "▲ +339.88 (+0.41%)",
+      "pct": "+0.41%",
       "pos": true
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,421",
-    "gold22k": "114,973",
-    "goldChgStr": "-₹1187 (-0.94%)",
-    "goldPctStr": "-0.94%",
+    "gold24k": "125,219",
+    "gold22k": "114,788",
+    "goldChgStr": "-₹1389 (-1.10%)",
+    "goldPctStr": "-1.10%",
     "goldPos": false,
-    "silver1kg": "151,589",
-    "silverChgStr": "-₹1439 (-0.94%)",
-    "silverPctStr": "-0.94%",
+    "silver1kg": "151,102",
+    "silverChgStr": "-₹1926 (-1.26%)",
+    "silverPctStr": "-1.26%",
     "silverPos": false,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -796,24 +796,9 @@
   ],
   "news": [
     {
-      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
-      "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
-      "time": "Tue, 23 Apr 2024 15:46:31 +0530"
-    },
-    {
-      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
-      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
-      "time": "Tue, 23 Apr 2024 14:51:26 +0530"
-    },
-    {
-      "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
-      "link": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
-      "time": "Tue, 23 Apr 2024 12:23:21 +0530"
-    },
-    {
-      "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
-      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
-      "time": "Tue, 23 Apr 2024 09:45:50 +0530"
+      "title": "Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms",
+      "time": "Mon, 28 Dec 2026 16:50:47 +0530"
     },
     {
       "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
@@ -839,11 +824,6 @@
       "title": "RBI measures on debt to draw foreign money, lower borrowing costs for firms: Report",
       "link": "https://economictimes.indiatimes.com/markets/bonds/rbi-measures-on-debt-to-draw-foreign-money-lower-borrowing-costs-for-firms-report/articleshow/137104017.cms",
       "time": "Mon, 28 Dec 2026 14:30:23 +0530"
-    },
-    {
-      "title": "Year-end lull, oil risks curb India bond moves",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
-      "time": "Mon, 28 Dec 2026 11:22:12 +0530"
     }
   ]
 }
