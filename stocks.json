@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 04:00 PM IST",
+  "updated_at": "28 Dec 2026, 05:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,459",
-    "gold22k": "115,008",
-    "goldChgStr": "-₹1149 (-0.91%)",
-    "goldPctStr": "-0.91%",
+    "gold24k": "125,421",
+    "gold22k": "114,973",
+    "goldChgStr": "-₹1187 (-0.94%)",
+    "goldPctStr": "-0.94%",
     "goldPos": false,
-    "silver1kg": "151,319",
-    "silverChgStr": "-₹1710 (-1.12%)",
-    "silverPctStr": "-1.12%",
+    "silver1kg": "151,589",
+    "silverChgStr": "-₹1439 (-0.94%)",
+    "silverPctStr": "-0.94%",
     "silverPos": false,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -816,6 +816,16 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/upbeat-dollar-drags-rupee-to-one-month-low-forward-premiums-slide/articleshow/137107008.cms",
+      "time": "Mon, 28 Dec 2026 16:12:29 +0530"
+    },
+    {
+      "title": "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
+      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
+      "time": "Mon, 28 Dec 2026 15:42:01 +0530"
+    },
+    {
       "title": "European shares muted as energy gains offset tech losses",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-muted-as-energy-gains-offset-tech-losses/articleshow/137105985.cms",
       "time": "Mon, 28 Dec 2026 15:38:29 +0530"
@@ -834,16 +844,6 @@
       "title": "Year-end lull, oil risks curb India bond moves",
       "link": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
       "time": "Mon, 28 Dec 2026 11:22:12 +0530"
-    },
-    {
-      "title": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
-      "time": "Mon, 28 Dec 2026 11:17:35 +0530"
-    },
-    {
-      "title": "South Korea shares slip on chip export curbs",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms",
-      "time": "Mon, 28 Dec 2026 10:22:44 +0530"
     }
   ]
 }
