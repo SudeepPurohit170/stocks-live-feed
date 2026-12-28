@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 03:45 PM IST",
+  "updated_at": "28 Dec 2026, 03:50 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,479.22",
-      "diff": "▲ +300.02 (+0.37%)",
-      "pct": "+0.37%",
+      "val": "82,754.25",
+      "diff": "▲ +575.05 (+0.70%)",
+      "pct": "+0.70%",
       "pos": true
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,560",
-    "gold22k": "115,100",
-    "goldChgStr": "-₹1048 (-0.83%)",
-    "goldPctStr": "-0.83%",
+    "gold24k": "125,452",
+    "gold22k": "115,002",
+    "goldChgStr": "-₹1156 (-0.91%)",
+    "goldPctStr": "-0.91%",
     "goldPos": false,
-    "silver1kg": "151,463",
-    "silverChgStr": "-₹1565 (-1.02%)",
-    "silverPctStr": "-1.02%",
+    "silver1kg": "151,228",
+    "silverChgStr": "-₹1800 (-1.18%)",
+    "silverPctStr": "-1.18%",
     "silverPos": false,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -816,6 +816,16 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "European shares muted as energy gains offset tech losses",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-muted-as-energy-gains-offset-tech-losses/articleshow/137105985.cms",
+      "time": "Mon, 28 Dec 2026 15:38:29 +0530"
+    },
+    {
+      "title": "Japan's Nikkei ends lower on chip industry worries",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-ends-lower-on-chip-industry-worries/articleshow/137105944.cms",
+      "time": "Mon, 28 Dec 2026 15:33:58 +0530"
+    },
+    {
       "title": "RBI measures on debt to draw foreign money, lower borrowing costs for firms: Report",
       "link": "https://economictimes.indiatimes.com/markets/bonds/rbi-measures-on-debt-to-draw-foreign-money-lower-borrowing-costs-for-firms-report/articleshow/137104017.cms",
       "time": "Mon, 28 Dec 2026 14:30:23 +0530"
@@ -834,16 +844,6 @@
       "title": "South Korea shares slip on chip export curbs",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms",
       "time": "Mon, 28 Dec 2026 10:22:44 +0530"
-    },
-    {
-      "title": "GMDC among 4 stocks showing RSI Trending Up. Own any?",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
-      "time": "Mon, 28 Dec 2026 10:11:45 +0530"
-    },
-    {
-      "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-9-paise-to-93-10-against-us-dollar-in-early-trade/articleshow/137097127.cms",
-      "time": "Mon, 28 Dec 2026 10:10:26 +0530"
     }
   ]
 }
