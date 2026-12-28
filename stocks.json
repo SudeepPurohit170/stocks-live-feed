@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 09:00 AM IST",
+  "updated_at": "28 Dec 2026, 09:05 AM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "124,333",
-    "gold22k": "113,976",
-    "goldChgStr": "-₹1456 (-1.16%)",
-    "goldPctStr": "-1.16%",
+    "gold24k": "124,388",
+    "gold22k": "114,027",
+    "goldChgStr": "-₹1400 (-1.11%)",
+    "goldPctStr": "-1.11%",
     "goldPos": false,
-    "silver1kg": "150,339",
-    "silverChgStr": "-₹1699 (-1.12%)",
-    "silverPctStr": "-1.12%",
+    "silver1kg": "150,519",
+    "silverChgStr": "-₹1520 (-1.00%)",
+    "silverPctStr": "-1.00%",
     "silverPos": false,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -816,11 +816,6 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
-      "title": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
-      "time": "Mon, 28 Dec 2026 08:35:47 +0530"
-    },
-    {
       "title": "D-Street's decade-long winning run at risk as AI hedge fades",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms",
       "time": "Mon, 28 Dec 2026 08:05:01 +0530"
@@ -844,6 +839,11 @@
       "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: Gift Nifty drops marginally; Asian stocks slip",
       "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
       "time": "Mon, 28 Dec 2026 07:18:19 +0530"
+    },
+    {
+      "title": "Rupee likely to navigate global storms with resilience in 2027",
+      "link": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-navigate-global-storms-with-resilience-in-2027/articleshow/137094292.cms",
+      "time": "Mon, 28 Dec 2026 07:09:02 +0530"
     }
   ]
 }
