@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 03:55 PM IST",
+  "updated_at": "28 Dec 2026, 04:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,519.08",
-      "diff": "▲ +339.88 (+0.41%)",
-      "pct": "+0.41%",
+      "val": "82,479.22",
+      "diff": "▲ +300.02 (+0.37%)",
+      "pct": "+0.37%",
       "pos": true
     },
     {
@@ -35,10 +35,10 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,466",
-    "gold22k": "115,014",
-    "goldChgStr": "-₹1142 (-0.90%)",
-    "goldPctStr": "-0.90%",
+    "gold24k": "125,459",
+    "gold22k": "115,008",
+    "goldChgStr": "-₹1149 (-0.91%)",
+    "goldPctStr": "-0.91%",
     "goldPos": false,
     "silver1kg": "151,319",
     "silverChgStr": "-₹1710 (-1.12%)",
