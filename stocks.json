@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 06:00 PM IST",
+  "updated_at": "28 Dec 2026, 07:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,519.08",
-      "diff": "▲ +339.88 (+0.41%)",
-      "pct": "+0.41%",
+      "val": "82,479.22",
+      "diff": "▲ +300.02 (+0.37%)",
+      "pct": "+0.37%",
       "pos": true
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,219",
-    "gold22k": "114,788",
-    "goldChgStr": "-₹1389 (-1.10%)",
-    "goldPctStr": "-1.10%",
+    "gold24k": "124,973",
+    "gold22k": "114,563",
+    "goldChgStr": "-₹1635 (-1.29%)",
+    "goldPctStr": "-1.29%",
     "goldPos": false,
-    "silver1kg": "151,102",
-    "silverChgStr": "-₹1926 (-1.26%)",
-    "silverPctStr": "-1.26%",
+    "silver1kg": "150,832",
+    "silverChgStr": "-₹2197 (-1.44%)",
+    "silverPctStr": "-1.44%",
     "silverPos": false,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -796,6 +796,16 @@
   ],
   "news": [
     {
+      "title": "From Apple to Nvidia: How MagSeven companies fared in 2026",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-apple-to-nvidia-how-magseven-companies-fared-in-2026/slideshow/137111954.cms",
+      "time": "Mon, 28 Dec 2026 18:45:56 +0530"
+    },
+    {
+      "title": "Dalal Street bets big on cybersecurity. But is the rally running ahead of reality?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/dalal-street-bets-big-on-cybersecurity-but-is-the-rally-running-ahead-of-reality/videoshow/137111732.cms",
+      "time": "Mon, 28 Dec 2026 18:44:00 +0530"
+    },
+    {
       "title": "Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms",
       "time": "Mon, 28 Dec 2026 16:50:47 +0530"
@@ -814,16 +824,6 @@
       "title": "European shares muted as energy gains offset tech losses",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-muted-as-energy-gains-offset-tech-losses/articleshow/137105985.cms",
       "time": "Mon, 28 Dec 2026 15:38:29 +0530"
-    },
-    {
-      "title": "Japan's Nikkei ends lower on chip industry worries",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-ends-lower-on-chip-industry-worries/articleshow/137105944.cms",
-      "time": "Mon, 28 Dec 2026 15:33:58 +0530"
-    },
-    {
-      "title": "RBI measures on debt to draw foreign money, lower borrowing costs for firms: Report",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/rbi-measures-on-debt-to-draw-foreign-money-lower-borrowing-costs-for-firms-report/articleshow/137104017.cms",
-      "time": "Mon, 28 Dec 2026 14:30:23 +0530"
     }
   ]
 }
