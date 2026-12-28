@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 07:00 PM IST",
+  "updated_at": "28 Dec 2026, 08:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "124,973",
-    "gold22k": "114,563",
-    "goldChgStr": "-₹1635 (-1.29%)",
-    "goldPctStr": "-1.29%",
+    "gold24k": "125,307",
+    "gold22k": "114,869",
+    "goldChgStr": "-₹1281 (-1.01%)",
+    "goldPctStr": "-1.01%",
     "goldPos": false,
-    "silver1kg": "150,832",
-    "silverChgStr": "-₹2197 (-1.44%)",
-    "silverPctStr": "-1.44%",
+    "silver1kg": "152,070",
+    "silverChgStr": "-₹934 (-0.61%)",
+    "silverPctStr": "-0.61%",
     "silverPos": false,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -796,6 +796,31 @@
   ],
   "news": [
     {
+      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+      "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+      "time": "Tue, 23 Apr 2024 15:46:31 +0530"
+    },
+    {
+      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+      "time": "Tue, 23 Apr 2024 14:51:26 +0530"
+    },
+    {
+      "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+      "link": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+      "time": "Tue, 23 Apr 2024 12:23:21 +0530"
+    },
+    {
+      "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+      "time": "Tue, 23 Apr 2024 09:45:50 +0530"
+    },
+    {
+      "title": "India bonds hemmed in by oil risks, cash crunch",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms",
+      "time": "Mon, 28 Dec 2026 18:54:44 +0530"
+    },
+    {
       "title": "From Apple to Nvidia: How MagSeven companies fared in 2026",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-apple-to-nvidia-how-magseven-companies-fared-in-2026/slideshow/137111954.cms",
       "time": "Mon, 28 Dec 2026 18:45:56 +0530"
@@ -806,6 +831,11 @@
       "time": "Mon, 28 Dec 2026 18:44:00 +0530"
     },
     {
+      "title": "US Stock Market Live Updates: US stock futures slide as Cuba strikes, China chip curbs revive AI trade worries",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms",
+      "time": "Mon, 28 Dec 2026 18:40:35 +0530"
+    },
+    {
       "title": "Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms",
       "time": "Mon, 28 Dec 2026 16:50:47 +0530"
@@ -814,16 +844,6 @@
       "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
       "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/upbeat-dollar-drags-rupee-to-one-month-low-forward-premiums-slide/articleshow/137107008.cms",
       "time": "Mon, 28 Dec 2026 16:12:29 +0530"
-    },
-    {
-      "title": "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
-      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
-      "time": "Mon, 28 Dec 2026 15:42:01 +0530"
-    },
-    {
-      "title": "European shares muted as energy gains offset tech losses",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-muted-as-energy-gains-offset-tech-losses/articleshow/137105985.cms",
-      "time": "Mon, 28 Dec 2026 15:38:29 +0530"
     }
   ]
 }
