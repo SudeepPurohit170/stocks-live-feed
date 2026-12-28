@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 09:01 PM IST",
+  "updated_at": "28 Dec 2026, 10:01 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,223",
-    "gold22k": "114,792",
-    "goldChgStr": "-₹1364 (-1.08%)",
-    "goldPctStr": "-1.08%",
+    "gold24k": "125,203",
+    "gold22k": "114,773",
+    "goldChgStr": "-₹1385 (-1.09%)",
+    "goldPctStr": "-1.09%",
     "goldPos": false,
-    "silver1kg": "151,601",
-    "silverChgStr": "-₹1403 (-0.92%)",
-    "silverPctStr": "-0.92%",
+    "silver1kg": "151,186",
+    "silverChgStr": "-₹1818 (-1.19%)",
+    "silverPctStr": "-1.19%",
     "silverPos": false,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -816,6 +816,11 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
+      "time": "Mon, 28 Dec 2026 21:31:10 +0530"
+    },
+    {
       "title": "Contra funds: Smart contrarian bet or value trap? 6 things to know",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/contra-funds-smart-contrarian-bet-or-value-trap-6-things-to-know/slideshow/137113921.cms",
       "time": "Mon, 28 Dec 2026 19:56:25 +0530"
@@ -839,11 +844,6 @@
       "title": "US Stock Market Live Updates: US stocks fall as China chip curbs hit semiconductor shares, Cuba tensions weigh",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms",
       "time": "Mon, 28 Dec 2026 18:40:35 +0530"
-    },
-    {
-      "title": "Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms",
-      "time": "Mon, 28 Dec 2026 16:50:47 +0530"
     }
   ]
 }
