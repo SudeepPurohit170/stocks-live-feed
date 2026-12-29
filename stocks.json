@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 05:01 PM IST",
+  "updated_at": "29 Dec 2026, 06:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,177",
-    "gold22k": "114,750",
-    "goldChgStr": "-₹21 (-0.02%)",
-    "goldPctStr": "-0.02%",
+    "gold24k": "125,188",
+    "gold22k": "114,759",
+    "goldChgStr": "-₹10 (-0.01%)",
+    "goldPctStr": "-0.01%",
     "goldPos": false,
-    "silver1kg": "153,556",
-    "silverChgStr": "+₹3545 (+2.36%)",
-    "silverPctStr": "+2.36%",
+    "silver1kg": "153,809",
+    "silverChgStr": "+₹3798 (+2.53%)",
+    "silverPctStr": "+2.53%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -872,6 +872,11 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms",
+      "time": "Tue, 29 Dec 2026 17:45:41 +0530"
+    },
+    {
       "title": "Rupee slides 2 paise to settle at 93.60 against US dollar",
       "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
       "time": "Tue, 29 Dec 2026 16:16:52 +0530"
@@ -895,11 +900,6 @@
       "title": "Alphabet Stock: Why Google parent shares are under pressure",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
       "time": "Tue, 29 Dec 2026 11:35:12 +0530"
-    },
-    {
-      "title": "Higher US yields, oil drag India bonds in muted trade",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms",
-      "time": "Tue, 29 Dec 2026 10:36:07 +0530"
     }
   ]
 }
