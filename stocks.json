@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 09:00 PM IST",
+  "updated_at": "29 Dec 2026, 10:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "124,625",
-    "gold22k": "114,243",
-    "goldChgStr": "-₹573 (-0.46%)",
-    "goldPctStr": "-0.46%",
+    "gold24k": "124,211",
+    "gold22k": "113,864",
+    "goldChgStr": "-₹987 (-0.79%)",
+    "goldPctStr": "-0.79%",
     "goldPos": false,
-    "silver1kg": "152,130",
-    "silverChgStr": "+₹2119 (+1.41%)",
-    "silverPctStr": "+1.41%",
+    "silver1kg": "150,487",
+    "silverChgStr": "+₹477 (+0.32%)",
+    "silverPctStr": "+0.32%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -872,6 +872,16 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms",
+      "time": "Tue, 29 Dec 2026 21:04:34 +0530"
+    },
+    {
+      "title": "8 remarkable trades in global markets in 2026",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms",
+      "time": "Tue, 29 Dec 2026 20:35:00 +0530"
+    },
+    {
       "title": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms",
       "time": "Tue, 29 Dec 2026 20:03:50 +0530"
@@ -887,19 +897,9 @@
       "time": "Tue, 29 Dec 2026 19:15:47 +0530"
     },
     {
-      "title": "US Stock Market live updates: US stocks open lower as AI concerns and rising yields weigh on sentiment",
+      "title": "US Stock Market live updates: US stocks churn as Treasury yields rise ahead of Fed minutes",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
       "time": "Tue, 29 Dec 2026 18:39:14 +0530"
-    },
-    {
-      "title": "NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms",
-      "time": "Tue, 29 Dec 2026 18:19:59 +0530"
-    },
-    {
-      "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms",
-      "time": "Tue, 29 Dec 2026 17:45:41 +0530"
     }
   ]
 }
