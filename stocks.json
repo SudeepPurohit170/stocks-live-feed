@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 04:00 PM IST",
+  "updated_at": "29 Dec 2026, 05:01 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "81,906.22",
-      "diff": "▼ -612.86 (-0.74%)",
-      "pct": "-0.74%",
+      "val": "82,181.98",
+      "diff": "▼ -337.10 (-0.41%)",
+      "pct": "-0.41%",
       "pos": false
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,750",
-    "gold22k": "115,275",
-    "goldChgStr": "+₹552 (+0.44%)",
-    "goldPctStr": "+0.44%",
-    "goldPos": true,
-    "silver1kg": "154,639",
-    "silverChgStr": "+₹4628 (+3.09%)",
-    "silverPctStr": "+3.09%",
+    "gold24k": "125,177",
+    "gold22k": "114,750",
+    "goldChgStr": "-₹21 (-0.02%)",
+    "goldPctStr": "-0.02%",
+    "goldPos": false,
+    "silver1kg": "153,556",
+    "silverChgStr": "+₹3545 (+2.36%)",
+    "silverPctStr": "+2.36%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -872,6 +872,16 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "Rupee slides 2 paise to settle at 93.60 against US dollar",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
+      "time": "Tue, 29 Dec 2026 16:16:52 +0530"
+    },
+    {
+      "title": "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
+      "time": "Tue, 29 Dec 2026 16:00:34 +0530"
+    },
+    {
       "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
       "time": "Tue, 29 Dec 2026 12:15:11 +0530"
@@ -890,16 +900,6 @@
       "title": "Higher US yields, oil drag India bonds in muted trade",
       "link": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms",
       "time": "Tue, 29 Dec 2026 10:36:07 +0530"
-    },
-    {
-      "title": "USA Rare Earth stock jumps: What's driving the rally?",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/usa-rare-earth-stock-jumps-whats-driving-the-rally/slideshow/137128324.cms",
-      "time": "Tue, 29 Dec 2026 10:30:45 +0530"
-    },
-    {
-      "title": "Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/olectra-greentech-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137127965.cms",
-      "time": "Tue, 29 Dec 2026 10:18:00 +0530"
     }
   ]
 }
