@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 03:40 PM IST",
+  "updated_at": "29 Dec 2026, 03:45 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "81,896.84",
-      "diff": "▼ -622.23 (-0.75%)",
-      "pct": "-0.75%",
+      "val": "81,931.77",
+      "diff": "▼ -587.30 (-0.71%)",
+      "pct": "-0.71%",
       "pos": false
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,910",
-    "gold22k": "115,422",
-    "goldChgStr": "+₹712 (+0.57%)",
-    "goldPctStr": "+0.57%",
+    "gold24k": "125,837",
+    "gold22k": "115,355",
+    "goldChgStr": "+₹639 (+0.51%)",
+    "goldPctStr": "+0.51%",
     "goldPos": true,
-    "silver1kg": "154,838",
-    "silverChgStr": "+₹4827 (+3.22%)",
-    "silverPctStr": "+3.22%",
+    "silver1kg": "154,892",
+    "silverChgStr": "+₹4881 (+3.25%)",
+    "silverPctStr": "+3.25%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
