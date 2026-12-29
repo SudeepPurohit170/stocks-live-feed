@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 06:00 PM IST",
+  "updated_at": "29 Dec 2026, 07:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,181.98",
-      "diff": "▼ -337.10 (-0.41%)",
-      "pct": "-0.41%",
+      "val": "81,906.22",
+      "diff": "▼ -612.86 (-0.74%)",
+      "pct": "-0.74%",
       "pos": false
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,188",
-    "gold22k": "114,759",
-    "goldChgStr": "-₹10 (-0.01%)",
-    "goldPctStr": "-0.01%",
+    "gold24k": "125,156",
+    "gold22k": "114,731",
+    "goldChgStr": "-₹42 (-0.03%)",
+    "goldPctStr": "-0.03%",
     "goldPos": false,
-    "silver1kg": "153,809",
-    "silverChgStr": "+₹3798 (+2.53%)",
-    "silverPctStr": "+2.53%",
+    "silver1kg": "153,141",
+    "silverChgStr": "+₹3130 (+2.09%)",
+    "silverPctStr": "+2.09%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -872,6 +872,11 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms",
+      "time": "Tue, 29 Dec 2026 18:19:59 +0530"
+    },
+    {
       "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms",
       "time": "Tue, 29 Dec 2026 17:45:41 +0530"
@@ -895,11 +900,6 @@
       "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
       "time": "Tue, 29 Dec 2026 11:48:56 +0530"
-    },
-    {
-      "title": "Alphabet Stock: Why Google parent shares are under pressure",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
-      "time": "Tue, 29 Dec 2026 11:35:12 +0530"
     }
   ]
 }
