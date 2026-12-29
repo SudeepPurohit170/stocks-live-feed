@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 08:01 PM IST",
+  "updated_at": "29 Dec 2026, 09:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "125,149",
-    "gold22k": "114,724",
-    "goldChgStr": "-₹49 (-0.04%)",
-    "goldPctStr": "-0.04%",
+    "gold24k": "124,625",
+    "gold22k": "114,243",
+    "goldChgStr": "-₹573 (-0.46%)",
+    "goldPctStr": "-0.46%",
     "goldPos": false,
-    "silver1kg": "153,069",
-    "silverChgStr": "+₹3058 (+2.04%)",
-    "silverPctStr": "+2.04%",
+    "silver1kg": "152,130",
+    "silverChgStr": "+₹2119 (+1.41%)",
+    "silverPctStr": "+1.41%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -872,12 +872,22 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms",
+      "time": "Tue, 29 Dec 2026 20:03:50 +0530"
+    },
+    {
+      "title": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms",
+      "time": "Tue, 29 Dec 2026 20:01:22 +0530"
+    },
+    {
       "title": "India bonds slide as US debt selloff compounds supply pain",
       "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms",
       "time": "Tue, 29 Dec 2026 19:15:47 +0530"
     },
     {
-      "title": "US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump",
+      "title": "US Stock Market live updates: US stocks open lower as AI concerns and rising yields weigh on sentiment",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
       "time": "Tue, 29 Dec 2026 18:39:14 +0530"
     },
@@ -890,16 +900,6 @@
       "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms",
       "time": "Tue, 29 Dec 2026 17:45:41 +0530"
-    },
-    {
-      "title": "Rupee slides 2 paise to settle at 93.60 against US dollar",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
-      "time": "Tue, 29 Dec 2026 16:16:52 +0530"
-    },
-    {
-      "title": "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
-      "time": "Tue, 29 Dec 2026 16:00:34 +0530"
     }
   ]
 }
