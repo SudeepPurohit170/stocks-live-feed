@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Dec 2026, 03:55 PM IST",
+  "updated_at": "30 Dec 2026, 04:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "81,546.42",
-      "diff": "▼ -635.55 (-0.77%)",
-      "pct": "-0.77%",
+      "val": "81,642.69",
+      "diff": "▼ -539.29 (-0.66%)",
+      "pct": "-0.66%",
       "pos": false
     },
     {
@@ -35,14 +35,14 @@
     }
   ],
   "bullion": {
-    "gold24k": "123,850",
-    "gold22k": "113,533",
-    "goldChgStr": "-₹132 (-0.11%)",
-    "goldPctStr": "-0.11%",
+    "gold24k": "123,794",
+    "gold22k": "113,482",
+    "goldChgStr": "-₹188 (-0.15%)",
+    "goldPctStr": "-0.15%",
     "goldPos": false,
-    "silver1kg": "149,080",
-    "silverChgStr": "+₹423 (+0.28%)",
-    "silverPctStr": "+0.28%",
+    "silver1kg": "149,008",
+    "silverChgStr": "+₹351 (+0.24%)",
+    "silverPctStr": "+0.24%",
     "silverPos": true,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
@@ -886,6 +886,11 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
+      "time": "Wed, 30 Dec 2026 15:56:48 +0530"
+    },
+    {
       "title": "Softer oil, US yields buoy India bonds ahead of New Year",
       "link": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
       "time": "Wed, 30 Dec 2026 14:30:08 +0530"
@@ -909,11 +914,6 @@
       "title": "Want to Rely Less on Your Monthly Salary? Take the 20% Expense Challenge in 2027",
       "link": "https://economictimes.indiatimes.com/markets/bonds/want-to-rely-less-on-your-monthly-salary-take-the-20-expense-challenge-in-2027/articleshow/137163110.cms",
       "time": "Wed, 30 Dec 2026 13:53:02 +0530"
-    },
-    {
-      "title": "Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own?",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-and-tcs-among-6-tata-group-stocks-that-fell-over-20-in-2026-how-many-do-you-own/slideshow/137164791.cms",
-      "time": "Wed, 30 Dec 2026 13:25:28 +0530"
     }
   ]
 }
