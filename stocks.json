@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Dec 2026, 03:30 PM IST",
+  "updated_at": "30 Dec 2026, 03:35 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,10 +12,10 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "81,556.40",
-      "diff": "▼ -625.58 (-0.76%)",
-      "pct": "-0.76%",
-      "pos": false
+      "val": "82,181.98",
+      "diff": "▲ +0.00 (+0.00%)",
+      "pct": "+0.00%",
+      "pos": true
     },
     {
       "exchange": "NSE",
@@ -34,7 +34,18 @@
       "pos": true
     }
   ],
-  "bullion": null,
+  "bullion": {
+    "gold24k": "123,801",
+    "gold22k": "113,488",
+    "goldChgStr": "-₹181 (-0.15%)",
+    "goldPctStr": "-0.15%",
+    "goldPos": false,
+    "silver1kg": "149,116",
+    "silverChgStr": "+₹459 (+0.31%)",
+    "silverPctStr": "+0.31%",
+    "silverPos": true,
+    "note": "Indicative India landed rate (excl. 3% GST & making charges)"
+  },
   "gainers": [
     {
       "name": "Tata Consultancy Services",
@@ -46,7 +57,7 @@
       "pct": "+1.59%",
       "raw_pct": 1.59,
       "vol": "1.31M",
-      "raw_vol": 1308540,
+      "raw_vol": 1308539,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -60,7 +71,7 @@
       "pct": "+0.79%",
       "raw_pct": 0.79,
       "vol": "1.72M",
-      "raw_vol": 1717387,
+      "raw_vol": 1717386,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -74,7 +85,7 @@
       "pct": "+0.77%",
       "raw_pct": 0.77,
       "vol": "7.29M",
-      "raw_vol": 7285456,
+      "raw_vol": 7285455,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -88,7 +99,7 @@
       "pct": "+0.75%",
       "raw_pct": 0.75,
       "vol": "220K",
-      "raw_vol": 220413,
+      "raw_vol": 220412,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -102,7 +113,7 @@
       "pct": "+0.58%",
       "raw_pct": 0.58,
       "vol": "12.34M",
-      "raw_vol": 12344457,
+      "raw_vol": 12344456,
       "pos": true,
       "signal": "Neutral"
     },
@@ -116,7 +127,7 @@
       "pct": "+0.51%",
       "raw_pct": 0.51,
       "vol": "1.92M",
-      "raw_vol": 1916718,
+      "raw_vol": 1916672,
       "pos": true,
       "signal": "Neutral"
     },
@@ -130,7 +141,7 @@
       "pct": "+0.32%",
       "raw_pct": 0.32,
       "vol": "19.18M",
-      "raw_vol": 19175864,
+      "raw_vol": 19175844,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -144,7 +155,7 @@
       "pct": "+0.01%",
       "raw_pct": 0.01,
       "vol": "2.59M",
-      "raw_vol": 2591303,
+      "raw_vol": 2591301,
       "pos": true,
       "signal": "Neutral"
     }
@@ -160,7 +171,7 @@
       "pct": "-2.56%",
       "raw_pct": -2.56,
       "vol": "25.93M",
-      "raw_vol": 25925659,
+      "raw_vol": 25925654,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -174,7 +185,7 @@
       "pct": "-1.75%",
       "raw_pct": -1.75,
       "vol": "21.01M",
-      "raw_vol": 21011141,
+      "raw_vol": 21011138,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -188,7 +199,7 @@
       "pct": "-1.62%",
       "raw_pct": -1.62,
       "vol": "1.15M",
-      "raw_vol": 1152761,
+      "raw_vol": 1152760,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -202,7 +213,7 @@
       "pct": "-1.28%",
       "raw_pct": -1.28,
       "vol": "8.99M",
-      "raw_vol": 8987013,
+      "raw_vol": 8987012,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -216,7 +227,7 @@
       "pct": "-1.25%",
       "raw_pct": -1.25,
       "vol": "989K",
-      "raw_vol": 988561,
+      "raw_vol": 988560,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -230,7 +241,7 @@
       "pct": "-1.20%",
       "raw_pct": -1.2,
       "vol": "7.69M",
-      "raw_vol": 7692560,
+      "raw_vol": 7692555,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -244,7 +255,7 @@
       "pct": "-1.09%",
       "raw_pct": -1.09,
       "vol": "8.43M",
-      "raw_vol": 8432425,
+      "raw_vol": 8432418,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -258,7 +269,7 @@
       "pct": "-1.02%",
       "raw_pct": -1.02,
       "vol": "1.39M",
-      "raw_vol": 1391796,
+      "raw_vol": 1391794,
       "pos": false,
       "signal": "Neutral"
     },
@@ -272,7 +283,7 @@
       "pct": "-0.81%",
       "raw_pct": -0.81,
       "vol": "8.71M",
-      "raw_vol": 8713773,
+      "raw_vol": 8713741,
       "pos": false,
       "signal": "Neutral"
     },
@@ -286,7 +297,7 @@
       "pct": "-0.80%",
       "raw_pct": -0.8,
       "vol": "280K",
-      "raw_vol": 279603,
+      "raw_vol": 279553,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -300,7 +311,7 @@
       "pct": "-0.78%",
       "raw_pct": -0.78,
       "vol": "1.08M",
-      "raw_vol": 1083544,
+      "raw_vol": 1083376,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -314,7 +325,7 @@
       "pct": "-0.75%",
       "raw_pct": -0.75,
       "vol": "5.88M",
-      "raw_vol": 5875142,
+      "raw_vol": 5875141,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -328,7 +339,7 @@
       "pct": "-0.49%",
       "raw_pct": -0.49,
       "vol": "1.31M",
-      "raw_vol": 1312361,
+      "raw_vol": 1311901,
       "pos": false,
       "signal": "Neutral"
     },
@@ -342,7 +353,7 @@
       "pct": "-0.44%",
       "raw_pct": -0.44,
       "vol": "703K",
-      "raw_vol": 702907,
+      "raw_vol": 702897,
       "pos": false,
       "signal": "Neutral"
     },
@@ -356,7 +367,7 @@
       "pct": "-0.29%",
       "raw_pct": -0.29,
       "vol": "4.99M",
-      "raw_vol": 4985509,
+      "raw_vol": 4985484,
       "pos": false,
       "signal": "Neutral"
     },
@@ -370,7 +381,7 @@
       "pct": "-0.21%",
       "raw_pct": -0.21,
       "vol": "1.34M",
-      "raw_vol": 1343120,
+      "raw_vol": 1343118,
       "pos": false,
       "signal": "Neutral"
     },
@@ -384,7 +395,7 @@
       "pct": "-0.20%",
       "raw_pct": -0.2,
       "vol": "3.79M",
-      "raw_vol": 3792373,
+      "raw_vol": 3792372,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -398,7 +409,7 @@
       "pct": "-0.19%",
       "raw_pct": -0.19,
       "vol": "7.38M",
-      "raw_vol": 7382773,
+      "raw_vol": 7380875,
       "pos": false,
       "signal": "Neutral"
     },
@@ -412,7 +423,7 @@
       "pct": "-0.14%",
       "raw_pct": -0.14,
       "vol": "3.78M",
-      "raw_vol": 3782258,
+      "raw_vol": 3782257,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -426,7 +437,7 @@
       "pct": "-0.14%",
       "raw_pct": -0.14,
       "vol": "3.80M",
-      "raw_vol": 3796231,
+      "raw_vol": 3796174,
       "pos": false,
       "signal": "Weak / Watch"
     }
@@ -442,7 +453,7 @@
       "pct": "+1.59%",
       "raw_pct": 1.59,
       "vol": "1.31M",
-      "raw_vol": 1308540,
+      "raw_vol": 1308539,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -456,7 +467,7 @@
       "pct": "+0.79%",
       "raw_pct": 0.79,
       "vol": "1.72M",
-      "raw_vol": 1717387,
+      "raw_vol": 1717386,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -470,7 +481,7 @@
       "pct": "+0.77%",
       "raw_pct": 0.77,
       "vol": "7.29M",
-      "raw_vol": 7285456,
+      "raw_vol": 7285455,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -484,7 +495,7 @@
       "pct": "+0.75%",
       "raw_pct": 0.75,
       "vol": "220K",
-      "raw_vol": 220413,
+      "raw_vol": 220412,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -498,7 +509,7 @@
       "pct": "+0.58%",
       "raw_pct": 0.58,
       "vol": "12.34M",
-      "raw_vol": 12344457,
+      "raw_vol": 12344456,
       "pos": true,
       "signal": "Neutral"
     },
@@ -512,7 +523,7 @@
       "pct": "+0.51%",
       "raw_pct": 0.51,
       "vol": "1.92M",
-      "raw_vol": 1916718,
+      "raw_vol": 1916672,
       "pos": true,
       "signal": "Neutral"
     },
@@ -526,7 +537,7 @@
       "pct": "+0.32%",
       "raw_pct": 0.32,
       "vol": "19.18M",
-      "raw_vol": 19175864,
+      "raw_vol": 19175844,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -540,7 +551,7 @@
       "pct": "+0.01%",
       "raw_pct": 0.01,
       "vol": "2.59M",
-      "raw_vol": 2591303,
+      "raw_vol": 2591301,
       "pos": true,
       "signal": "Neutral"
     },
@@ -554,7 +565,7 @@
       "pct": "-0.07%",
       "raw_pct": -0.07,
       "vol": "3.20M",
-      "raw_vol": 3203107,
+      "raw_vol": 3203105,
       "pos": false,
       "signal": "Bullish Trend"
     },
@@ -568,7 +579,7 @@
       "pct": "-0.14%",
       "raw_pct": -0.14,
       "vol": "3.78M",
-      "raw_vol": 3782258,
+      "raw_vol": 3782257,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -582,7 +593,7 @@
       "pct": "-0.14%",
       "raw_pct": -0.14,
       "vol": "3.80M",
-      "raw_vol": 3796231,
+      "raw_vol": 3796174,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -596,7 +607,7 @@
       "pct": "-0.19%",
       "raw_pct": -0.19,
       "vol": "7.38M",
-      "raw_vol": 7382773,
+      "raw_vol": 7380875,
       "pos": false,
       "signal": "Neutral"
     },
@@ -610,7 +621,7 @@
       "pct": "-0.20%",
       "raw_pct": -0.2,
       "vol": "3.79M",
-      "raw_vol": 3792373,
+      "raw_vol": 3792372,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -624,7 +635,7 @@
       "pct": "-0.21%",
       "raw_pct": -0.21,
       "vol": "1.34M",
-      "raw_vol": 1343120,
+      "raw_vol": 1343118,
       "pos": false,
       "signal": "Neutral"
     },
@@ -638,7 +649,7 @@
       "pct": "-0.29%",
       "raw_pct": -0.29,
       "vol": "4.99M",
-      "raw_vol": 4985509,
+      "raw_vol": 4985484,
       "pos": false,
       "signal": "Neutral"
     },
@@ -652,7 +663,7 @@
       "pct": "-0.44%",
       "raw_pct": -0.44,
       "vol": "703K",
-      "raw_vol": 702907,
+      "raw_vol": 702897,
       "pos": false,
       "signal": "Neutral"
     },
@@ -666,7 +677,7 @@
       "pct": "-0.49%",
       "raw_pct": -0.49,
       "vol": "1.31M",
-      "raw_vol": 1312361,
+      "raw_vol": 1311901,
       "pos": false,
       "signal": "Neutral"
     },
@@ -680,7 +691,7 @@
       "pct": "-0.75%",
       "raw_pct": -0.75,
       "vol": "5.88M",
-      "raw_vol": 5875142,
+      "raw_vol": 5875141,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -694,7 +705,7 @@
       "pct": "-0.78%",
       "raw_pct": -0.78,
       "vol": "1.08M",
-      "raw_vol": 1083544,
+      "raw_vol": 1083376,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -708,7 +719,7 @@
       "pct": "-0.80%",
       "raw_pct": -0.8,
       "vol": "280K",
-      "raw_vol": 279603,
+      "raw_vol": 279553,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -722,7 +733,7 @@
       "pct": "-0.81%",
       "raw_pct": -0.81,
       "vol": "8.71M",
-      "raw_vol": 8713773,
+      "raw_vol": 8713741,
       "pos": false,
       "signal": "Neutral"
     },
@@ -736,7 +747,7 @@
       "pct": "-1.02%",
       "raw_pct": -1.02,
       "vol": "1.39M",
-      "raw_vol": 1391796,
+      "raw_vol": 1391794,
       "pos": false,
       "signal": "Neutral"
     },
@@ -750,7 +761,7 @@
       "pct": "-1.09%",
       "raw_pct": -1.09,
       "vol": "8.43M",
-      "raw_vol": 8432425,
+      "raw_vol": 8432418,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -764,7 +775,7 @@
       "pct": "-1.20%",
       "raw_pct": -1.2,
       "vol": "7.69M",
-      "raw_vol": 7692560,
+      "raw_vol": 7692555,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -778,7 +789,7 @@
       "pct": "-1.25%",
       "raw_pct": -1.25,
       "vol": "989K",
-      "raw_vol": 988561,
+      "raw_vol": 988560,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -792,7 +803,7 @@
       "pct": "-1.28%",
       "raw_pct": -1.28,
       "vol": "8.99M",
-      "raw_vol": 8987013,
+      "raw_vol": 8987012,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -806,7 +817,7 @@
       "pct": "-1.62%",
       "raw_pct": -1.62,
       "vol": "1.15M",
-      "raw_vol": 1152761,
+      "raw_vol": 1152760,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -820,7 +831,7 @@
       "pct": "-1.75%",
       "raw_pct": -1.75,
       "vol": "21.01M",
-      "raw_vol": 21011141,
+      "raw_vol": 21011138,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -834,12 +845,32 @@
       "pct": "-2.56%",
       "raw_pct": -2.56,
       "vol": "25.93M",
-      "raw_vol": 25925659,
+      "raw_vol": 25925654,
       "pos": false,
       "signal": "Weak / Watch"
     }
   ],
   "news": [
+    {
+      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+      "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+      "time": "Tue, 23 Apr 2024 15:46:31 +0530"
+    },
+    {
+      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+      "time": "Tue, 23 Apr 2024 14:51:26 +0530"
+    },
+    {
+      "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+      "link": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+      "time": "Tue, 23 Apr 2024 12:23:21 +0530"
+    },
+    {
+      "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+      "time": "Tue, 23 Apr 2024 09:45:50 +0530"
+    },
     {
       "title": "Softer oil, US yields buoy India bonds ahead of New Year",
       "link": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
