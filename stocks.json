@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 11:00 PM IST",
+  "updated_at": "30 Dec 2026, 09:00 AM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "81,906.22",
-      "diff": "▼ -612.86 (-0.74%)",
-      "pct": "-0.74%",
+      "val": "82,181.98",
+      "diff": "▼ -337.10 (-0.41%)",
+      "pct": "-0.41%",
       "pos": false
     },
     {
@@ -35,15 +35,15 @@
     }
   ],
   "bullion": {
-    "gold24k": "124,069",
-    "gold22k": "113,734",
-    "goldChgStr": "-₹1129 (-0.90%)",
-    "goldPctStr": "-0.90%",
+    "gold24k": "123,883",
+    "gold22k": "113,564",
+    "goldChgStr": "-₹1405 (-1.12%)",
+    "goldPctStr": "-1.12%",
     "goldPos": false,
-    "silver1kg": "150,307",
-    "silverChgStr": "+₹296 (+0.20%)",
-    "silverPctStr": "+0.20%",
-    "silverPos": true,
+    "silver1kg": "149,404",
+    "silverChgStr": "-₹715 (-0.48%)",
+    "silverPctStr": "-0.48%",
+    "silverPos": false,
     "note": "Indicative India landed rate (excl. 3% GST & making charges)"
   },
   "gainers": [
@@ -57,23 +57,9 @@
       "pct": "+0.86%",
       "raw_pct": 0.86,
       "vol": "2.86M",
-      "raw_vol": 2863671,
+      "raw_vol": 2864364,
       "pos": true,
       "signal": "Bullish Trend"
-    },
-    {
-      "name": "Bharti Airtel",
-      "symbol": "BHARTIARTL",
-      "sector": "Telecom",
-      "price": "1,954.00",
-      "raw_price": 1954.0,
-      "chg": "+7.60",
-      "pct": "+0.39%",
-      "raw_pct": 0.39,
-      "vol": "4.17M",
-      "raw_vol": 4168023,
-      "pos": true,
-      "signal": "Weak / Watch"
     },
     {
       "name": "ITC Ltd",
@@ -84,8 +70,8 @@
       "chg": "+0.85",
       "pct": "+0.29%",
       "raw_pct": 0.29,
-      "vol": "13.53M",
-      "raw_vol": 13533351,
+      "vol": "13.21M",
+      "raw_vol": 13212842,
       "pos": true,
       "signal": "Neutral"
     },
@@ -99,23 +85,9 @@
       "pct": "+0.15%",
       "raw_pct": 0.15,
       "vol": "1.22M",
-      "raw_vol": 1221457,
+      "raw_vol": 1221857,
       "pos": true,
       "signal": "Neutral"
-    },
-    {
-      "name": "Tech Mahindra",
-      "symbol": "TECHM",
-      "sector": "IT",
-      "price": "905.30",
-      "raw_price": 905.2999877929688,
-      "chg": "+1.10",
-      "pct": "+0.12%",
-      "raw_pct": 0.12,
-      "vol": "2.20M",
-      "raw_vol": 2195531,
-      "pos": true,
-      "signal": "Weak / Watch"
     },
     {
       "name": "Axis Bank",
@@ -126,8 +98,8 @@
       "chg": "+0.90",
       "pct": "+0.06%",
       "raw_pct": 0.06,
-      "vol": "4.64M",
-      "raw_vol": 4638472,
+      "vol": "4.55M",
+      "raw_vol": 4546953,
       "pos": true,
       "signal": "Neutral"
     },
@@ -141,7 +113,7 @@
       "pct": "+0.06%",
       "raw_pct": 0.06,
       "vol": "3.00M",
-      "raw_vol": 3002870,
+      "raw_vol": 3003277,
       "pos": true,
       "signal": "Neutral"
     },
@@ -155,12 +127,26 @@
       "pct": "+0.04%",
       "raw_pct": 0.04,
       "vol": "1.48M",
-      "raw_vol": 1475016,
+      "raw_vol": 1475036,
       "pos": true,
       "signal": "Neutral"
     }
   ],
   "losers": [
+    {
+      "name": "Bharti Airtel",
+      "symbol": "BHARTIARTL",
+      "sector": "Telecom",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "4.17M",
+      "raw_vol": 4168023,
+      "pos": false,
+      "signal": "Neutral"
+    },
     {
       "name": "IndusInd Bank",
       "symbol": "INDUSINDBK",
@@ -170,8 +156,8 @@
       "chg": "-22.00",
       "pct": "-2.18%",
       "raw_pct": -2.18,
-      "vol": "1.51M",
-      "raw_vol": 1505306,
+      "vol": "1.48M",
+      "raw_vol": 1480799,
       "pos": false,
       "signal": "Neutral"
     },
@@ -184,8 +170,8 @@
       "chg": "-16.70",
       "pct": "-1.52%",
       "raw_pct": -1.52,
-      "vol": "6.89M",
-      "raw_vol": 6893704,
+      "vol": "6.78M",
+      "raw_vol": 6778784,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -199,7 +185,7 @@
       "pct": "-1.42%",
       "raw_pct": -1.42,
       "vol": "424K",
-      "raw_vol": 424022,
+      "raw_vol": 424033,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -212,8 +198,8 @@
       "chg": "-27.90",
       "pct": "-1.13%",
       "raw_pct": -1.13,
-      "vol": "703K",
-      "raw_vol": 703404,
+      "vol": "691K",
+      "raw_vol": 690598,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -226,8 +212,8 @@
       "chg": "-3.00",
       "pct": "-1.11%",
       "raw_pct": -1.11,
-      "vol": "5.50M",
-      "raw_vol": 5501313,
+      "vol": "5.31M",
+      "raw_vol": 5311352,
       "pos": false,
       "signal": "Neutral"
     },
@@ -240,8 +226,8 @@
       "chg": "-108.00",
       "pct": "-0.91%",
       "raw_pct": -0.91,
-      "vol": "165K",
-      "raw_vol": 164939,
+      "vol": "160K",
+      "raw_vol": 159739,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -254,8 +240,8 @@
       "chg": "-21.70",
       "pct": "-0.87%",
       "raw_pct": -0.87,
-      "vol": "2.30M",
-      "raw_vol": 2295745,
+      "vol": "2.25M",
+      "raw_vol": 2253976,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -268,8 +254,8 @@
       "chg": "-6.80",
       "pct": "-0.79%",
       "raw_pct": -0.79,
-      "vol": "46.66M",
-      "raw_vol": 46656930,
+      "vol": "23.53M",
+      "raw_vol": 23532295,
       "pos": false,
       "signal": "Neutral"
     },
@@ -282,8 +268,8 @@
       "chg": "-33.00",
       "pct": "-0.78%",
       "raw_pct": -0.78,
-      "vol": "1.26M",
-      "raw_vol": 1264705,
+      "vol": "1.24M",
+      "raw_vol": 1236397,
       "pos": false,
       "signal": "Neutral"
     },
@@ -296,8 +282,8 @@
       "chg": "-9.40",
       "pct": "-0.76%",
       "raw_pct": -0.76,
-      "vol": "10.43M",
-      "raw_vol": 10427872,
+      "vol": "9.87M",
+      "raw_vol": 9867865,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -311,7 +297,7 @@
       "pct": "-0.72%",
       "raw_pct": -0.72,
       "vol": "1.53M",
-      "raw_vol": 1534444,
+      "raw_vol": 1534450,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -324,8 +310,8 @@
       "chg": "-2.55",
       "pct": "-0.66%",
       "raw_pct": -0.66,
-      "vol": "6.15M",
-      "raw_vol": 6145855,
+      "vol": "6.04M",
+      "raw_vol": 6044687,
       "pos": false,
       "signal": "Neutral"
     },
@@ -338,8 +324,8 @@
       "chg": "-2.00",
       "pct": "-0.63%",
       "raw_pct": -0.63,
-      "vol": "6.12M",
-      "raw_vol": 6121266,
+      "vol": "5.77M",
+      "raw_vol": 5773760,
       "pos": false,
       "signal": "Neutral"
     },
@@ -352,8 +338,8 @@
       "chg": "-11.10",
       "pct": "-0.61%",
       "raw_pct": -0.61,
-      "vol": "1.37M",
-      "raw_vol": 1371560,
+      "vol": "1.35M",
+      "raw_vol": 1354018,
       "pos": false,
       "signal": "Neutral"
     },
@@ -366,8 +352,8 @@
       "chg": "-4.80",
       "pct": "-0.44%",
       "raw_pct": -0.44,
-      "vol": "4.35M",
-      "raw_vol": 4347113,
+      "vol": "4.10M",
+      "raw_vol": 4099265,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -380,8 +366,8 @@
       "chg": "-19.90",
       "pct": "-0.42%",
       "raw_pct": -0.42,
-      "vol": "438K",
-      "raw_vol": 438250,
+      "vol": "419K",
+      "raw_vol": 418832,
       "pos": false,
       "signal": "Neutral"
     },
@@ -394,8 +380,8 @@
       "chg": "-0.61",
       "pct": "-0.38%",
       "raw_pct": -0.38,
-      "vol": "16.92M",
-      "raw_vol": 16917551,
+      "vol": "16.67M",
+      "raw_vol": 16667386,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -409,7 +395,7 @@
       "pct": "-0.33%",
       "raw_pct": -0.33,
       "vol": "1.01M",
-      "raw_vol": 1010197,
+      "raw_vol": 1010511,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -422,27 +408,27 @@
       "chg": "-3.90",
       "pct": "-0.24%",
       "raw_pct": -0.24,
-      "vol": "9.72M",
-      "raw_vol": 9724097,
-      "pos": false,
-      "signal": "Neutral"
-    },
-    {
-      "name": "Kotak Mahindra Bank",
-      "symbol": "KOTAKBANK",
-      "sector": "Banking",
-      "price": "516.00",
-      "raw_price": 516.0,
-      "chg": "-0.75",
-      "pct": "-0.15%",
-      "raw_pct": -0.15,
-      "vol": "8.17M",
-      "raw_vol": 8166384,
+      "vol": "9.58M",
+      "raw_vol": 9577197,
       "pos": false,
       "signal": "Neutral"
     }
   ],
   "stocks": [
+    {
+      "name": "Bharti Airtel",
+      "symbol": "BHARTIARTL",
+      "sector": "Telecom",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "4.17M",
+      "raw_vol": 4168023,
+      "pos": false,
+      "signal": "Neutral"
+    },
     {
       "name": "Sun Pharma",
       "symbol": "SUNPHARMA",
@@ -453,23 +439,9 @@
       "pct": "+0.86%",
       "raw_pct": 0.86,
       "vol": "2.86M",
-      "raw_vol": 2863671,
+      "raw_vol": 2864364,
       "pos": true,
       "signal": "Bullish Trend"
-    },
-    {
-      "name": "Bharti Airtel",
-      "symbol": "BHARTIARTL",
-      "sector": "Telecom",
-      "price": "1,954.00",
-      "raw_price": 1954.0,
-      "chg": "+7.60",
-      "pct": "+0.39%",
-      "raw_pct": 0.39,
-      "vol": "4.17M",
-      "raw_vol": 4168023,
-      "pos": true,
-      "signal": "Weak / Watch"
     },
     {
       "name": "ITC Ltd",
@@ -480,8 +452,8 @@
       "chg": "+0.85",
       "pct": "+0.29%",
       "raw_pct": 0.29,
-      "vol": "13.53M",
-      "raw_vol": 13533351,
+      "vol": "13.21M",
+      "raw_vol": 13212842,
       "pos": true,
       "signal": "Neutral"
     },
@@ -495,23 +467,9 @@
       "pct": "+0.15%",
       "raw_pct": 0.15,
       "vol": "1.22M",
-      "raw_vol": 1221457,
+      "raw_vol": 1221857,
       "pos": true,
       "signal": "Neutral"
-    },
-    {
-      "name": "Tech Mahindra",
-      "symbol": "TECHM",
-      "sector": "IT",
-      "price": "905.30",
-      "raw_price": 905.2999877929688,
-      "chg": "+1.10",
-      "pct": "+0.12%",
-      "raw_pct": 0.12,
-      "vol": "2.20M",
-      "raw_vol": 2195531,
-      "pos": true,
-      "signal": "Weak / Watch"
     },
     {
       "name": "Axis Bank",
@@ -522,8 +480,8 @@
       "chg": "+0.90",
       "pct": "+0.06%",
       "raw_pct": 0.06,
-      "vol": "4.64M",
-      "raw_vol": 4638472,
+      "vol": "4.55M",
+      "raw_vol": 4546953,
       "pos": true,
       "signal": "Neutral"
     },
@@ -537,7 +495,7 @@
       "pct": "+0.06%",
       "raw_pct": 0.06,
       "vol": "3.00M",
-      "raw_vol": 3002870,
+      "raw_vol": 3003277,
       "pos": true,
       "signal": "Neutral"
     },
@@ -551,7 +509,7 @@
       "pct": "+0.04%",
       "raw_pct": 0.04,
       "vol": "1.48M",
-      "raw_vol": 1475016,
+      "raw_vol": 1475036,
       "pos": true,
       "signal": "Neutral"
     },
@@ -564,8 +522,8 @@
       "chg": "-0.06",
       "pct": "-0.03%",
       "raw_pct": -0.03,
-      "vol": "4.76M",
-      "raw_vol": 4763578,
+      "vol": "4.59M",
+      "raw_vol": 4586259,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -578,8 +536,8 @@
       "chg": "-0.75",
       "pct": "-0.15%",
       "raw_pct": -0.15,
-      "vol": "8.17M",
-      "raw_vol": 8166384,
+      "vol": "7.96M",
+      "raw_vol": 7963842,
       "pos": false,
       "signal": "Neutral"
     },
@@ -592,8 +550,8 @@
       "chg": "-3.90",
       "pct": "-0.24%",
       "raw_pct": -0.24,
-      "vol": "9.72M",
-      "raw_vol": 9724097,
+      "vol": "9.58M",
+      "raw_vol": 9577197,
       "pos": false,
       "signal": "Neutral"
     },
@@ -607,7 +565,7 @@
       "pct": "-0.33%",
       "raw_pct": -0.33,
       "vol": "1.01M",
-      "raw_vol": 1010197,
+      "raw_vol": 1010511,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -620,8 +578,8 @@
       "chg": "-0.61",
       "pct": "-0.38%",
       "raw_pct": -0.38,
-      "vol": "16.92M",
-      "raw_vol": 16917551,
+      "vol": "16.67M",
+      "raw_vol": 16667386,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -634,8 +592,8 @@
       "chg": "-19.90",
       "pct": "-0.42%",
       "raw_pct": -0.42,
-      "vol": "438K",
-      "raw_vol": 438250,
+      "vol": "419K",
+      "raw_vol": 418832,
       "pos": false,
       "signal": "Neutral"
     },
@@ -648,8 +606,8 @@
       "chg": "-4.80",
       "pct": "-0.44%",
       "raw_pct": -0.44,
-      "vol": "4.35M",
-      "raw_vol": 4347113,
+      "vol": "4.10M",
+      "raw_vol": 4099265,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -662,8 +620,8 @@
       "chg": "-11.10",
       "pct": "-0.61%",
       "raw_pct": -0.61,
-      "vol": "1.37M",
-      "raw_vol": 1371560,
+      "vol": "1.35M",
+      "raw_vol": 1354018,
       "pos": false,
       "signal": "Neutral"
     },
@@ -676,8 +634,8 @@
       "chg": "-2.00",
       "pct": "-0.63%",
       "raw_pct": -0.63,
-      "vol": "6.12M",
-      "raw_vol": 6121266,
+      "vol": "5.77M",
+      "raw_vol": 5773760,
       "pos": false,
       "signal": "Neutral"
     },
@@ -690,8 +648,8 @@
       "chg": "-2.55",
       "pct": "-0.66%",
       "raw_pct": -0.66,
-      "vol": "6.15M",
-      "raw_vol": 6145855,
+      "vol": "6.04M",
+      "raw_vol": 6044687,
       "pos": false,
       "signal": "Neutral"
     },
@@ -705,7 +663,7 @@
       "pct": "-0.72%",
       "raw_pct": -0.72,
       "vol": "1.53M",
-      "raw_vol": 1534444,
+      "raw_vol": 1534450,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -718,8 +676,8 @@
       "chg": "-9.40",
       "pct": "-0.76%",
       "raw_pct": -0.76,
-      "vol": "10.43M",
-      "raw_vol": 10427872,
+      "vol": "9.87M",
+      "raw_vol": 9867865,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -732,8 +690,8 @@
       "chg": "-33.00",
       "pct": "-0.78%",
       "raw_pct": -0.78,
-      "vol": "1.26M",
-      "raw_vol": 1264705,
+      "vol": "1.24M",
+      "raw_vol": 1236397,
       "pos": false,
       "signal": "Neutral"
     },
@@ -746,8 +704,8 @@
       "chg": "-6.80",
       "pct": "-0.79%",
       "raw_pct": -0.79,
-      "vol": "46.66M",
-      "raw_vol": 46656930,
+      "vol": "23.53M",
+      "raw_vol": 23532295,
       "pos": false,
       "signal": "Neutral"
     },
@@ -760,8 +718,8 @@
       "chg": "-21.70",
       "pct": "-0.87%",
       "raw_pct": -0.87,
-      "vol": "2.30M",
-      "raw_vol": 2295745,
+      "vol": "2.25M",
+      "raw_vol": 2253976,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -774,8 +732,8 @@
       "chg": "-108.00",
       "pct": "-0.91%",
       "raw_pct": -0.91,
-      "vol": "165K",
-      "raw_vol": 164939,
+      "vol": "160K",
+      "raw_vol": 159739,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -788,8 +746,8 @@
       "chg": "-3.00",
       "pct": "-1.11%",
       "raw_pct": -1.11,
-      "vol": "5.50M",
-      "raw_vol": 5501313,
+      "vol": "5.31M",
+      "raw_vol": 5311352,
       "pos": false,
       "signal": "Neutral"
     },
@@ -802,8 +760,8 @@
       "chg": "-27.90",
       "pct": "-1.13%",
       "raw_pct": -1.13,
-      "vol": "703K",
-      "raw_vol": 703404,
+      "vol": "691K",
+      "raw_vol": 690598,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -817,7 +775,7 @@
       "pct": "-1.42%",
       "raw_pct": -1.42,
       "vol": "424K",
-      "raw_vol": 424022,
+      "raw_vol": 424033,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -830,8 +788,8 @@
       "chg": "-16.70",
       "pct": "-1.52%",
       "raw_pct": -1.52,
-      "vol": "6.89M",
-      "raw_vol": 6893704,
+      "vol": "6.78M",
+      "raw_vol": 6778784,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -844,8 +802,22 @@
       "chg": "-22.00",
       "pct": "-2.18%",
       "raw_pct": -2.18,
-      "vol": "1.51M",
-      "raw_vol": 1505306,
+      "vol": "1.48M",
+      "raw_vol": 1480799,
+      "pos": false,
+      "signal": "Neutral"
+    },
+    {
+      "name": "Tech Mahindra",
+      "symbol": "TECHM",
+      "sector": "IT",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "2.20M",
+      "raw_vol": 2195531,
       "pos": false,
       "signal": "Neutral"
     }
@@ -872,34 +844,34 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
-      "title": "Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms",
-      "time": "Tue, 29 Dec 2026 21:04:34 +0530"
+      "title": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/137157033.cms",
+      "time": "Wed, 30 Dec 2026 08:37:13 +0530"
     },
     {
-      "title": "8 remarkable trades in global markets in 2026",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms",
-      "time": "Tue, 29 Dec 2026 20:35:00 +0530"
+      "title": "Dollar perched near 22-month high ahead of Fed minutes",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
+      "time": "Wed, 30 Dec 2026 07:39:55 +0530"
     },
     {
-      "title": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms",
-      "time": "Tue, 29 Dec 2026 20:03:50 +0530"
+      "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+      "time": "Wed, 30 Dec 2026 07:38:06 +0530"
     },
     {
-      "title": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms",
-      "time": "Tue, 29 Dec 2026 20:01:22 +0530"
+      "title": "Gold holds steady as markets await Fed minutes for rate clues",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms",
+      "time": "Wed, 30 Dec 2026 07:33:06 +0530"
     },
     {
-      "title": "India bonds slide as US debt selloff compounds supply pain",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms",
-      "time": "Tue, 29 Dec 2026 19:15:47 +0530"
+      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade lower",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
+      "time": "Wed, 30 Dec 2026 07:03:58 +0530"
     },
     {
-      "title": "US Stock Market live updates: US stocks churn as Treasury yields rise ahead of Fed minutes",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
-      "time": "Tue, 29 Dec 2026 18:39:14 +0530"
+      "title": "AI trade faces tougher test as Street seeks winners beyond tech",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-trade-faces-tougher-test-as-street-seeks-winners-beyond-tech/articleshow/137155400.cms",
+      "time": "Wed, 30 Dec 2026 06:51:35 +0530"
     }
   ]
 }
