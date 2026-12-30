@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Dec 2026, 05:00 PM IST",
+  "updated_at": "30 Dec 2026, 06:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -34,18 +34,7 @@
       "pos": false
     }
   ],
-  "bullion": {
-    "gold24k": "123,669",
-    "gold22k": "113,367",
-    "goldChgStr": "-₹313 (-0.25%)",
-    "goldPctStr": "-0.25%",
-    "goldPos": false,
-    "silver1kg": "148,484",
-    "silverChgStr": "-₹173 (-0.12%)",
-    "silverPctStr": "-0.12%",
-    "silverPos": false,
-    "note": "Indicative India landed rate (excl. 3% GST & making charges)"
-  },
+  "bullion": null,
   "gainers": [
     {
       "name": "IndusInd Bank",
@@ -886,6 +875,11 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
+      "time": "Wed, 30 Dec 2026 16:48:16 +0530"
+    },
+    {
       "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
       "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
       "time": "Wed, 30 Dec 2026 15:56:48 +0530"
@@ -909,11 +903,6 @@
       "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
       "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
       "time": "Wed, 30 Dec 2026 14:20:53 +0530"
-    },
-    {
-      "title": "Want to Rely Less on Your Monthly Salary? Take the 20% Expense Challenge in 2027",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/want-to-rely-less-on-your-monthly-salary-take-the-20-expense-challenge-in-2027/articleshow/137163110.cms",
-      "time": "Wed, 30 Dec 2026 13:53:02 +0530"
     }
   ]
 }
