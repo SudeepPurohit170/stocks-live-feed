@@ -1,5 +1,5 @@
 {
-  "updated_at": "31 Dec 2026, 05:00 PM IST",
+  "updated_at": "31 Dec 2026, 06:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,249.19",
-      "diff": "▲ +702.77 (+0.86%)",
-      "pct": "+0.86%",
+      "val": "82,115.24",
+      "diff": "▲ +568.82 (+0.70%)",
+      "pct": "+0.70%",
       "pos": true
     },
     {
@@ -875,6 +875,26 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms",
+      "time": "Thu, 31 Dec 2026 17:32:18 +0530"
+    },
+    {
+      "title": "Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
+      "time": "Thu, 31 Dec 2026 17:31:07 +0530"
+    },
+    {
+      "title": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
+      "time": "Thu, 31 Dec 2026 17:29:48 +0530"
+    },
+    {
+      "title": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
+      "time": "Thu, 31 Dec 2026 17:16:27 +0530"
+    },
+    {
       "title": "Rupee falls for ninth year as oil, outflows test RBI defences",
       "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences/articleshow/137197269.cms",
       "time": "Thu, 31 Dec 2026 16:26:15 +0530"
@@ -883,26 +903,6 @@
       "title": "Stock Market in 2026: Crashes, IPOs and Shockers",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-market-in-2026-crashes-ipos-and-shockers/videoshow/137196946.cms",
       "time": "Thu, 31 Dec 2026 16:11:00 +0530"
-    },
-    {
-      "title": "Meta stock outlook: What should investors watch next?",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
-      "time": "Thu, 31 Dec 2026 11:22:38 +0530"
-    },
-    {
-      "title": "India bonds buckle on last day of worst year in four",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
-      "time": "Thu, 31 Dec 2026 11:14:38 +0530"
-    },
-    {
-      "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
-      "time": "Thu, 31 Dec 2026 11:13:48 +0530"
-    },
-    {
-      "title": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/will-auto-stocks-accelerate-in-2027-after-a-muted-2026-here-are-jefferies-top-picks/slideshow/137189048.cms",
-      "time": "Thu, 31 Dec 2026 10:51:44 +0530"
     }
   ]
 }
