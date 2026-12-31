@@ -1,5 +1,5 @@
 {
-  "updated_at": "31 Dec 2026, 03:40 PM IST",
+  "updated_at": "31 Dec 2026, 03:45 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,097.84",
-      "diff": "▲ +551.42 (+0.68%)",
-      "pct": "+0.68%",
+      "val": "82,159.01",
+      "diff": "▲ +612.59 (+0.75%)",
+      "pct": "+0.75%",
       "pos": true
     },
     {
