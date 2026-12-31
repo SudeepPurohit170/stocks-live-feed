@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Dec 2026, 11:00 PM IST",
+  "updated_at": "31 Dec 2026, 09:00 AM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "81,642.69",
-      "diff": "▼ -539.29 (-0.66%)",
-      "pct": "-0.66%",
+      "val": "81,546.42",
+      "diff": "▼ -635.55 (-0.77%)",
+      "pct": "-0.77%",
       "pos": false
     },
     {
@@ -37,6 +37,34 @@
   "bullion": null,
   "gainers": [
     {
+      "name": "Bharti Airtel",
+      "symbol": "BHARTIARTL",
+      "sector": "Telecom",
+      "price": "1,957.00",
+      "raw_price": 1957.0,
+      "chg": "+3.00",
+      "pct": "+0.15%",
+      "raw_pct": 0.15,
+      "vol": "4.33M",
+      "raw_vol": 4330532,
+      "pos": true,
+      "signal": "Weak / Watch"
+    },
+    {
+      "name": "Bajaj Finance",
+      "symbol": "BAJFINANCE",
+      "sector": "NBFC",
+      "price": "1,115.40",
+      "raw_price": 1115.4000244140625,
+      "chg": "+25.10",
+      "pct": "+2.30%",
+      "raw_pct": 2.3,
+      "vol": "13.39M",
+      "raw_vol": 13394283,
+      "pos": true,
+      "signal": "Bullish Trend"
+    },
+    {
       "name": "IndusInd Bank",
       "symbol": "INDUSINDBK",
       "sector": "Banking",
@@ -46,7 +74,7 @@
       "pct": "+3.24%",
       "raw_pct": 3.24,
       "vol": "3.24M",
-      "raw_vol": 3238341,
+      "raw_vol": 3243124,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -59,8 +87,8 @@
       "chg": "+7.00",
       "pct": "+2.62%",
       "raw_pct": 2.62,
-      "vol": "13.55M",
-      "raw_vol": 13554376,
+      "vol": "14.08M",
+      "raw_vol": 14077268,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -74,37 +102,9 @@
       "pct": "+2.60%",
       "raw_pct": 2.6,
       "vol": "6.51M",
-      "raw_vol": 6512978,
+      "raw_vol": 6513823,
       "pos": true,
       "signal": "Weak / Watch"
-    },
-    {
-      "name": "UltraTech Cement",
-      "symbol": "ULTRACEMCO",
-      "sector": "Cement",
-      "price": "11,995.00",
-      "raw_price": 11995.0,
-      "chg": "+280.00",
-      "pct": "+2.39%",
-      "raw_pct": 2.39,
-      "vol": "359K",
-      "raw_vol": 359080,
-      "pos": true,
-      "signal": "Neutral"
-    },
-    {
-      "name": "Bajaj Finance",
-      "symbol": "BAJFINANCE",
-      "sector": "NBFC",
-      "price": "1,115.40",
-      "raw_price": 1115.4000244140625,
-      "chg": "+25.10",
-      "pct": "+2.30%",
-      "raw_pct": 2.3,
-      "vol": "13.37M",
-      "raw_vol": 13373166,
-      "pos": true,
-      "signal": "Bullish Trend"
     },
     {
       "name": "Sun Pharma",
@@ -116,7 +116,7 @@
       "pct": "+1.79%",
       "raw_pct": 1.79,
       "vol": "4.27M",
-      "raw_vol": 4269343,
+      "raw_vol": 4270122,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -130,21 +130,7 @@
       "pct": "+0.73%",
       "raw_pct": 0.73,
       "vol": "10.76M",
-      "raw_vol": 10757321,
-      "pos": true,
-      "signal": "Neutral"
-    },
-    {
-      "name": "Titan Company",
-      "symbol": "TITAN",
-      "sector": "Consumer",
-      "price": "4,795.20",
-      "raw_price": 4795.2001953125,
-      "chg": "+23.20",
-      "pct": "+0.49%",
-      "raw_pct": 0.49,
-      "vol": "805K",
-      "raw_vol": 805031,
+      "raw_vol": 10760476,
       "pos": true,
       "signal": "Neutral"
     },
@@ -158,23 +144,9 @@
       "pct": "+0.32%",
       "raw_pct": 0.32,
       "vol": "1.48M",
-      "raw_vol": 1480687,
+      "raw_vol": 1480809,
       "pos": true,
       "signal": "Neutral"
-    },
-    {
-      "name": "Bharti Airtel",
-      "symbol": "BHARTIARTL",
-      "sector": "Telecom",
-      "price": "1,957.00",
-      "raw_price": 1957.0,
-      "chg": "+3.00",
-      "pct": "+0.15%",
-      "raw_pct": 0.15,
-      "vol": "4.33M",
-      "raw_vol": 4328571,
-      "pos": true,
-      "signal": "Weak / Watch"
     },
     {
       "name": "Tech Mahindra",
@@ -186,7 +158,7 @@
       "pct": "+0.12%",
       "raw_pct": 0.12,
       "vol": "9.21M",
-      "raw_vol": 9208542,
+      "raw_vol": 9210503,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -200,7 +172,7 @@
       "pct": "+0.04%",
       "raw_pct": 0.04,
       "vol": "3.11M",
-      "raw_vol": 3106365,
+      "raw_vol": 3106502,
       "pos": true,
       "signal": "Neutral"
     },
@@ -213,8 +185,8 @@
       "chg": "+0.50",
       "pct": "+0.02%",
       "raw_pct": 0.02,
-      "vol": "1.36M",
-      "raw_vol": 1355387,
+      "vol": "1.37M",
+      "raw_vol": 1365929,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -228,13 +200,69 @@
       "pct": "+0.01%",
       "raw_pct": 0.01,
       "vol": "1.47M",
-      "raw_vol": 1467566,
+      "raw_vol": 1467861,
       "pos": true,
       "signal": "Neutral"
     }
   ],
   "losers": [
     {
+      "name": "Hindustan Unilever",
+      "symbol": "HINDUNILVR",
+      "sector": "FMCG",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "1.19M",
+      "raw_vol": 1194564,
+      "pos": false,
+      "signal": "Neutral"
+    },
+    {
+      "name": "Mahindra & Mahindra",
+      "symbol": "M&M",
+      "sector": "Auto",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "1.75M",
+      "raw_vol": 1749605,
+      "pos": false,
+      "signal": "Neutral"
+    },
+    {
+      "name": "Titan Company",
+      "symbol": "TITAN",
+      "sector": "Consumer",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "805K",
+      "raw_vol": 805031,
+      "pos": false,
+      "signal": "Neutral"
+    },
+    {
+      "name": "UltraTech Cement",
+      "symbol": "ULTRACEMCO",
+      "sector": "Cement",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "359K",
+      "raw_vol": 359080,
+      "pos": false,
+      "signal": "Neutral"
+    },
+    {
       "name": "HDFC Bank",
       "symbol": "HDFCBANK",
       "sector": "Banking",
@@ -243,22 +271,8 @@
       "chg": "-18.95",
       "pct": "-2.23%",
       "raw_pct": -2.23,
-      "vol": "23.82M",
-      "raw_vol": 23820428,
-      "pos": false,
-      "signal": "Weak / Watch"
-    },
-    {
-      "name": "Hindustan Unilever",
-      "symbol": "HINDUNILVR",
-      "sector": "FMCG",
-      "price": "2,103.60",
-      "raw_price": 2103.60009765625,
-      "chg": "-46.20",
-      "pct": "-2.15%",
-      "raw_pct": -2.15,
-      "vol": "1.19M",
-      "raw_vol": 1194564,
+      "vol": "23.83M",
+      "raw_vol": 23825125,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -271,8 +285,8 @@
       "chg": "-9.70",
       "pct": "-1.88%",
       "raw_pct": -1.88,
-      "vol": "24.05M",
-      "raw_vol": 24048786,
+      "vol": "24.34M",
+      "raw_vol": 24344069,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -285,8 +299,8 @@
       "chg": "-30.10",
       "pct": "-1.83%",
       "raw_pct": -1.83,
-      "vol": "8.99M",
-      "raw_vol": 8988582,
+      "vol": "9.00M",
+      "raw_vol": 9000305,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -299,8 +313,8 @@
       "chg": "-2.88",
       "pct": "-1.82%",
       "raw_pct": -1.82,
-      "vol": "37.50M",
-      "raw_vol": 37499586,
+      "vol": "37.51M",
+      "raw_vol": 37506533,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -313,24 +327,10 @@
       "chg": "-4.95",
       "pct": "-1.66%",
       "raw_pct": -1.66,
-      "vol": "10.66M",
-      "raw_vol": 10659313,
+      "vol": "10.67M",
+      "raw_vol": 10667683,
       "pos": false,
       "signal": "Weak / Watch"
-    },
-    {
-      "name": "Mahindra & Mahindra",
-      "symbol": "M&M",
-      "sector": "Auto",
-      "price": "3,402.90",
-      "raw_price": 3402.89990234375,
-      "chg": "-54.30",
-      "pct": "-1.57%",
-      "raw_pct": -1.57,
-      "vol": "1.75M",
-      "raw_vol": 1749605,
-      "pos": false,
-      "signal": "Neutral"
     },
     {
       "name": "Tata Consultancy Services",
@@ -342,7 +342,7 @@
       "pct": "-1.55%",
       "raw_pct": -1.55,
       "vol": "2.12M",
-      "raw_vol": 2119049,
+      "raw_vol": 2120474,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -355,8 +355,8 @@
       "chg": "-4.70",
       "pct": "-1.48%",
       "raw_pct": -1.48,
-      "vol": "15.89M",
-      "raw_vol": 15893491,
+      "vol": "15.90M",
+      "raw_vol": 15901200,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -370,7 +370,7 @@
       "pct": "-1.24%",
       "raw_pct": -1.24,
       "vol": "304K",
-      "raw_vol": 304284,
+      "raw_vol": 304429,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -384,7 +384,7 @@
       "pct": "-1.23%",
       "raw_pct": -1.23,
       "vol": "6.92M",
-      "raw_vol": 6919375,
+      "raw_vol": 6920159,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -398,7 +398,7 @@
       "pct": "-1.23%",
       "raw_pct": -1.23,
       "vol": "1.41M",
-      "raw_vol": 1408913,
+      "raw_vol": 1409264,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -412,7 +412,7 @@
       "pct": "-0.21%",
       "raw_pct": -0.21,
       "vol": "1.98M",
-      "raw_vol": 1977440,
+      "raw_vol": 1977567,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -426,7 +426,7 @@
       "pct": "-0.05%",
       "raw_pct": -0.05,
       "vol": "4.60M",
-      "raw_vol": 4599992,
+      "raw_vol": 4602820,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -439,13 +439,83 @@
       "chg": "-0.30",
       "pct": "-0.02%",
       "raw_pct": -0.02,
-      "vol": "20.75M",
-      "raw_vol": 20753743,
+      "vol": "20.77M",
+      "raw_vol": 20770317,
       "pos": false,
       "signal": "Weak / Watch"
     }
   ],
   "stocks": [
+    {
+      "name": "Bharti Airtel",
+      "symbol": "BHARTIARTL",
+      "sector": "Telecom",
+      "price": "1,957.00",
+      "raw_price": 1957.0,
+      "chg": "+3.00",
+      "pct": "+0.15%",
+      "raw_pct": 0.15,
+      "vol": "4.33M",
+      "raw_vol": 4330532,
+      "pos": true,
+      "signal": "Weak / Watch"
+    },
+    {
+      "name": "Hindustan Unilever",
+      "symbol": "HINDUNILVR",
+      "sector": "FMCG",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "1.19M",
+      "raw_vol": 1194564,
+      "pos": false,
+      "signal": "Neutral"
+    },
+    {
+      "name": "Bajaj Finance",
+      "symbol": "BAJFINANCE",
+      "sector": "NBFC",
+      "price": "1,115.40",
+      "raw_price": 1115.4000244140625,
+      "chg": "+25.10",
+      "pct": "+2.30%",
+      "raw_pct": 2.3,
+      "vol": "13.39M",
+      "raw_vol": 13394283,
+      "pos": true,
+      "signal": "Bullish Trend"
+    },
+    {
+      "name": "Mahindra & Mahindra",
+      "symbol": "M&M",
+      "sector": "Auto",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "1.75M",
+      "raw_vol": 1749605,
+      "pos": false,
+      "signal": "Neutral"
+    },
+    {
+      "name": "Titan Company",
+      "symbol": "TITAN",
+      "sector": "Consumer",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "805K",
+      "raw_vol": 805031,
+      "pos": false,
+      "signal": "Neutral"
+    },
     {
       "name": "IndusInd Bank",
       "symbol": "INDUSINDBK",
@@ -456,9 +526,23 @@
       "pct": "+3.24%",
       "raw_pct": 3.24,
       "vol": "3.24M",
-      "raw_vol": 3238341,
+      "raw_vol": 3243124,
       "pos": true,
       "signal": "Bullish Trend"
+    },
+    {
+      "name": "UltraTech Cement",
+      "symbol": "ULTRACEMCO",
+      "sector": "Cement",
+      "price": "nan",
+      "raw_price": NaN,
+      "chg": "+nan",
+      "pct": "+nan%",
+      "raw_pct": NaN,
+      "vol": "359K",
+      "raw_vol": 359080,
+      "pos": false,
+      "signal": "Neutral"
     },
     {
       "name": "Power Grid Corp",
@@ -469,8 +553,8 @@
       "chg": "+7.00",
       "pct": "+2.62%",
       "raw_pct": 2.62,
-      "vol": "13.55M",
-      "raw_vol": 13554376,
+      "vol": "14.08M",
+      "raw_vol": 14077268,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -484,37 +568,9 @@
       "pct": "+2.60%",
       "raw_pct": 2.6,
       "vol": "6.51M",
-      "raw_vol": 6512978,
+      "raw_vol": 6513823,
       "pos": true,
       "signal": "Weak / Watch"
-    },
-    {
-      "name": "UltraTech Cement",
-      "symbol": "ULTRACEMCO",
-      "sector": "Cement",
-      "price": "11,995.00",
-      "raw_price": 11995.0,
-      "chg": "+280.00",
-      "pct": "+2.39%",
-      "raw_pct": 2.39,
-      "vol": "359K",
-      "raw_vol": 359080,
-      "pos": true,
-      "signal": "Neutral"
-    },
-    {
-      "name": "Bajaj Finance",
-      "symbol": "BAJFINANCE",
-      "sector": "NBFC",
-      "price": "1,115.40",
-      "raw_price": 1115.4000244140625,
-      "chg": "+25.10",
-      "pct": "+2.30%",
-      "raw_pct": 2.3,
-      "vol": "13.37M",
-      "raw_vol": 13373166,
-      "pos": true,
-      "signal": "Bullish Trend"
     },
     {
       "name": "Sun Pharma",
@@ -526,7 +582,7 @@
       "pct": "+1.79%",
       "raw_pct": 1.79,
       "vol": "4.27M",
-      "raw_vol": 4269343,
+      "raw_vol": 4270122,
       "pos": true,
       "signal": "Bullish Trend"
     },
@@ -540,21 +596,7 @@
       "pct": "+0.73%",
       "raw_pct": 0.73,
       "vol": "10.76M",
-      "raw_vol": 10757321,
-      "pos": true,
-      "signal": "Neutral"
-    },
-    {
-      "name": "Titan Company",
-      "symbol": "TITAN",
-      "sector": "Consumer",
-      "price": "4,795.20",
-      "raw_price": 4795.2001953125,
-      "chg": "+23.20",
-      "pct": "+0.49%",
-      "raw_pct": 0.49,
-      "vol": "805K",
-      "raw_vol": 805031,
+      "raw_vol": 10760476,
       "pos": true,
       "signal": "Neutral"
     },
@@ -568,23 +610,9 @@
       "pct": "+0.32%",
       "raw_pct": 0.32,
       "vol": "1.48M",
-      "raw_vol": 1480687,
+      "raw_vol": 1480809,
       "pos": true,
       "signal": "Neutral"
-    },
-    {
-      "name": "Bharti Airtel",
-      "symbol": "BHARTIARTL",
-      "sector": "Telecom",
-      "price": "1,957.00",
-      "raw_price": 1957.0,
-      "chg": "+3.00",
-      "pct": "+0.15%",
-      "raw_pct": 0.15,
-      "vol": "4.33M",
-      "raw_vol": 4328571,
-      "pos": true,
-      "signal": "Weak / Watch"
     },
     {
       "name": "Tech Mahindra",
@@ -596,7 +624,7 @@
       "pct": "+0.12%",
       "raw_pct": 0.12,
       "vol": "9.21M",
-      "raw_vol": 9208542,
+      "raw_vol": 9210503,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -610,7 +638,7 @@
       "pct": "+0.04%",
       "raw_pct": 0.04,
       "vol": "3.11M",
-      "raw_vol": 3106365,
+      "raw_vol": 3106502,
       "pos": true,
       "signal": "Neutral"
     },
@@ -623,8 +651,8 @@
       "chg": "+0.50",
       "pct": "+0.02%",
       "raw_pct": 0.02,
-      "vol": "1.36M",
-      "raw_vol": 1355387,
+      "vol": "1.37M",
+      "raw_vol": 1365929,
       "pos": true,
       "signal": "Weak / Watch"
     },
@@ -638,7 +666,7 @@
       "pct": "+0.01%",
       "raw_pct": 0.01,
       "vol": "1.47M",
-      "raw_vol": 1467566,
+      "raw_vol": 1467861,
       "pos": true,
       "signal": "Neutral"
     },
@@ -651,8 +679,8 @@
       "chg": "-0.30",
       "pct": "-0.02%",
       "raw_pct": -0.02,
-      "vol": "20.75M",
-      "raw_vol": 20753743,
+      "vol": "20.77M",
+      "raw_vol": 20770317,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -666,7 +694,7 @@
       "pct": "-0.05%",
       "raw_pct": -0.05,
       "vol": "4.60M",
-      "raw_vol": 4599992,
+      "raw_vol": 4602820,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -680,7 +708,7 @@
       "pct": "-0.21%",
       "raw_pct": -0.21,
       "vol": "1.98M",
-      "raw_vol": 1977440,
+      "raw_vol": 1977567,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -694,7 +722,7 @@
       "pct": "-1.23%",
       "raw_pct": -1.23,
       "vol": "6.92M",
-      "raw_vol": 6919375,
+      "raw_vol": 6920159,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -708,7 +736,7 @@
       "pct": "-1.23%",
       "raw_pct": -1.23,
       "vol": "1.41M",
-      "raw_vol": 1408913,
+      "raw_vol": 1409264,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -722,7 +750,7 @@
       "pct": "-1.24%",
       "raw_pct": -1.24,
       "vol": "304K",
-      "raw_vol": 304284,
+      "raw_vol": 304429,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -735,8 +763,8 @@
       "chg": "-4.70",
       "pct": "-1.48%",
       "raw_pct": -1.48,
-      "vol": "15.89M",
-      "raw_vol": 15893491,
+      "vol": "15.90M",
+      "raw_vol": 15901200,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -750,23 +778,9 @@
       "pct": "-1.55%",
       "raw_pct": -1.55,
       "vol": "2.12M",
-      "raw_vol": 2119049,
+      "raw_vol": 2120474,
       "pos": false,
       "signal": "Weak / Watch"
-    },
-    {
-      "name": "Mahindra & Mahindra",
-      "symbol": "M&M",
-      "sector": "Auto",
-      "price": "3,402.90",
-      "raw_price": 3402.89990234375,
-      "chg": "-54.30",
-      "pct": "-1.57%",
-      "raw_pct": -1.57,
-      "vol": "1.75M",
-      "raw_vol": 1749605,
-      "pos": false,
-      "signal": "Neutral"
     },
     {
       "name": "ITC Ltd",
@@ -777,8 +791,8 @@
       "chg": "-4.95",
       "pct": "-1.66%",
       "raw_pct": -1.66,
-      "vol": "10.66M",
-      "raw_vol": 10659313,
+      "vol": "10.67M",
+      "raw_vol": 10667683,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -791,8 +805,8 @@
       "chg": "-2.88",
       "pct": "-1.82%",
       "raw_pct": -1.82,
-      "vol": "37.50M",
-      "raw_vol": 37499586,
+      "vol": "37.51M",
+      "raw_vol": 37506533,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -805,8 +819,8 @@
       "chg": "-30.10",
       "pct": "-1.83%",
       "raw_pct": -1.83,
-      "vol": "8.99M",
-      "raw_vol": 8988582,
+      "vol": "9.00M",
+      "raw_vol": 9000305,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -819,22 +833,8 @@
       "chg": "-9.70",
       "pct": "-1.88%",
       "raw_pct": -1.88,
-      "vol": "24.05M",
-      "raw_vol": 24048786,
-      "pos": false,
-      "signal": "Weak / Watch"
-    },
-    {
-      "name": "Hindustan Unilever",
-      "symbol": "HINDUNILVR",
-      "sector": "FMCG",
-      "price": "2,103.60",
-      "raw_price": 2103.60009765625,
-      "chg": "-46.20",
-      "pct": "-2.15%",
-      "raw_pct": -2.15,
-      "vol": "1.19M",
-      "raw_vol": 1194564,
+      "vol": "24.34M",
+      "raw_vol": 24344069,
       "pos": false,
       "signal": "Weak / Watch"
     },
@@ -847,8 +847,8 @@
       "chg": "-18.95",
       "pct": "-2.23%",
       "raw_pct": -2.23,
-      "vol": "23.82M",
-      "raw_vol": 23820428,
+      "vol": "23.83M",
+      "raw_vol": 23825125,
       "pos": false,
       "signal": "Weak / Watch"
     }
@@ -875,34 +875,34 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
+      "time": "Thu, 31 Dec 2026 08:40:08 +0530"
+    },
+    {
+      "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/articleshow/137185869.cms",
+      "time": "Thu, 31 Dec 2026 07:31:25 +0530"
+    },
+    {
+      "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
+      "time": "Thu, 31 Dec 2026 07:29:43 +0530"
+    },
+    {
+      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade lower",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms",
+      "time": "Thu, 31 Dec 2026 07:05:27 +0530"
+    },
+    {
+      "title": "Global Market Today: Asian stocks dip in thin trading, dollar steadies",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms",
+      "time": "Thu, 31 Dec 2026 06:10:09 +0530"
+    },
+    {
       "title": "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
       "time": "Wed, 30 Dec 2026 20:43:20 +0530"
-    },
-    {
-      "title": "US Stock Market live: US stocks trade flat as megacaps and chipmakers swing ahead of Fed minutes",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
-      "time": "Wed, 30 Dec 2026 18:36:47 +0530"
-    },
-    {
-      "title": "India's 10-year bond posts best day in a week as oil retreats",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
-      "time": "Wed, 30 Dec 2026 17:58:01 +0530"
-    },
-    {
-      "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
-      "time": "Wed, 30 Dec 2026 17:49:09 +0530"
-    },
-    {
-      "title": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
-      "time": "Wed, 30 Dec 2026 16:48:16 +0530"
-    },
-    {
-      "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
-      "time": "Wed, 30 Dec 2026 15:56:48 +0530"
     }
   ]
 }
