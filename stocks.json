@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Jan 2027, 03:50 PM IST",
+  "updated_at": "01 Jan 2027, 03:55 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,228.83",
-      "diff": "▼ -20.36 (-0.02%)",
-      "pct": "-0.02%",
+      "val": "82,154.55",
+      "diff": "▼ -94.64 (-0.12%)",
+      "pct": "-0.12%",
       "pos": false
     },
     {
