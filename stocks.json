@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Jan 2027, 06:00 PM IST",
+  "updated_at": "01 Jan 2027, 07:00 PM IST",
   "indices": [
     {
       "exchange": "NSE",
@@ -12,9 +12,9 @@
     {
       "exchange": "BSE",
       "name": "BSE SENSEX",
-      "val": "82,154.55",
-      "diff": "▼ -94.64 (-0.12%)",
-      "pct": "-0.12%",
+      "val": "82,228.83",
+      "diff": "▼ -20.36 (-0.02%)",
+      "pct": "-0.02%",
       "pos": false
     },
     {
@@ -875,6 +875,11 @@
       "time": "Tue, 23 Apr 2024 09:45:50 +0530"
     },
     {
+      "title": "US Treasury selloff drags India bonds to 2-month low",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
+      "time": "Fri, 01 Jan 2027 17:57:41 +0530"
+    },
+    {
       "title": "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms",
       "time": "Fri, 01 Jan 2027 17:33:17 +0530"
@@ -898,11 +903,6 @@
       "title": "Why are Anthropic shares falling? 10 things investors need to know",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-are-anthropic-shares-falling-10-things-investors-need-to-know/slideshow/137217659.cms",
       "time": "Fri, 01 Jan 2027 11:26:56 +0530"
-    },
-    {
-      "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms",
-      "time": "Fri, 01 Jan 2027 11:20:00 +0530"
     }
   ]
 }
